@@ -36,24 +36,25 @@ def get_font_color_hex(run):
             rgb = run.font.color.rgb
             return f"#{rgb[0]:02X}{rgb[1]:02X}{rgb[2]:02X}"
     except AttributeError:
-        # _SchemeColor などRGBが直接取得できない場合
         pass
     return "#000000"
 
 # ========================
-# PPTX → Markdown 変換（ノート対応版）
+# PPTX → Markdown 変換（ノート対応＋非表示スライドスキップ）
 # ========================
 def pptx_to_markdown(pptx_path="DLF.pptx",
                      md_path="slides.md",
                      image_dir="images",
                      use_font_color=True,
                      use_table_font_level=True,
-                     include_notes=True):
+                     include_notes=True,
+                     skip_hidden_slides=True):
     """
     PowerPoint(.pptx) を Markdown に変換する関数
     - use_font_color: Trueでフォント色を反映
     - use_table_font_level: Trueで表内テキストも段落レベル・フォントサイズを考慮
     - include_notes: TrueでスライドのノートもMarkdownに出力
+    - skip_hidden_slides: Trueで非表示スライドは処理スキップ
     """
     log.info(f"Loading presentation: {pptx_path}")
     prs = Presentation(pptx_path)
@@ -64,6 +65,11 @@ def pptx_to_markdown(pptx_path="DLF.pptx",
     # スライド単位で処理
     # ------------------------
     for slide_idx, slide in enumerate(prs.slides, start=1):
+        # 非表示スライドをスキップする場合
+        if skip_hidden_slides and slide.slide_show_transition and slide.slide_show_transition.hidden:
+            log.info(f"[SKIP] Slide {slide_idx} is hidden. Skipping.")
+            continue
+
         log.info(f"Processing Slide {slide_idx} ...")
 
         # ------------------------
@@ -223,12 +229,13 @@ if __name__ == '__main__':
         sys.exit(1)
     inputFile = sys.argv[1]
 
-    # オプション例：フォント色反映あり、表内段落レベル考慮あり、ノート出力有効
+    # オプション例：フォント色反映あり、表内段落レベル考慮あり、ノート出力有効、非表示スライドスキップ有効
     pptx_to_markdown(
         pptx_path=f"{inputFile}.pptx",
         md_path=f"{inputFile}.md",
         image_dir=f"images_{inputFile}",
         use_font_color=False,
         use_table_font_level=False,
-        include_notes=True
+        include_notes=True,
+        skip_hidden_slides=True
     )
