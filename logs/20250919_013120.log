@@ -1,0 +1,345 @@
+2025-09-19 01:31:20,146	__main__	INFO	82	Loading presentation: sample3.pptx
+2025-09-19 01:31:20,190	__main__	WARNING	63	[SECTION] Could not parse sections: 'Package' object has no attribute 'blob'
+2025-09-19 01:31:20,190	__main__	INFO	97	Processing Slide 1 ...
+2025-09-19 01:31:20,191	__main__	INFO	152	[TEXT] level=0, font=28.0, total=0, color=#000000, text='ビジネスフレームワーク PowerPointテンプレート'
+2025-09-19 01:31:20,192	__main__	INFO	152	[TEXT] level=0, font=20.0, total=0, color=#000000, text='テンプレート基本解説'
+2025-09-19 01:31:20,193	__main__	INFO	152	[TEXT] level=0, font=8.0, total=2, color=#000000, text='知的生産研究家、ショーケース・ティービー取締役COO'
+2025-09-19 01:31:20,193	__main__	INFO	152	[TEXT] level=0, font=12.0, total=1, color=#000000, text='永田 豊志 氏'
+2025-09-19 01:31:20,193	__main__	INFO	152	[TEXT] level=0, font=7.0, total=2, color=#000000, text='九州大学を卒業後、リクルートで新規事業開発を担当し、グループ会社のメディアファクトリーでは漫画やアニメ関連のコンテンツビジネスを立ち上げる。その後、コンピューター系雑誌の編集長や、CGキャラクターの版権管理ビジネス会社社長などを経て、2005年より企業のeマーケティング改善事業に特化した新会社、ショーケース・ティービーを共同設立。新しいWebマーケティング支援ツールの開発や経営に携わる。また、ライフワークとして、ビジネスパーソンの知的生産性研究に取り組んでおり、そのノウハウを広めるべく執筆活動や講演などを行う。近著に『知的生産力が劇的に高まる最強フレームワーク100』（ソフトバンククリエイティブ）、『頭がよくなる「図解思考」の技術』『プレゼンがうまい人の「図解思考」の技術』（ともに中経出版）、『トップ1%の人だけが実践している 思考の法則』（かんき出版）など。過去の著書は、中国、韓国、台湾などで翻訳され、若いビジネスパーソンに人気がある。'
+2025-09-19 01:31:20,194	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='1'
+2025-09-19 01:31:20,194	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,194	__main__	INFO	219	[IMAGE] Linked images_sample3/page_1.png (66% width)
+2025-09-19 01:31:20,194	__main__	INFO	97	Processing Slide 2 ...
+2025-09-19 01:31:20,195	__main__	INFO	120	[CHAPTER] New chapter: 著作権および利用上のご注意／免責事項
+2025-09-19 01:31:20,195	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='2'
+2025-09-19 01:31:20,195	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='この「ビジネスフレームワークテンプレート」（以下「テンプレート」といいます）は、日経ビジネスAssocie2013年10月10日発売号および2013年11月9日発売号でご紹介したテンプレートです。ご利用者自身の責任によりご利用下さい。'
+2025-09-19 01:31:20,196	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='著作権および利用上のご注意'
+2025-09-19 01:31:20,196	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='このテンプレートの著作権は、株式会社日経BP（以下「弊社」といいます）に帰属します。'
+2025-09-19 01:31:20,196	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='テンプレートの全部、または一部を第三者に譲渡、貸与、自動公衆送信（送信可能化を含む）することはできません。'
+2025-09-19 01:31:20,196	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='テンプレートの内容およびテンプレートのダウンロードサービスは、予告なく内容の変更、中断、または中止する場合があります。あらかじめご了承下さい。'
+2025-09-19 01:31:20,196	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='免責事項'
+2025-09-19 01:31:20,197	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='弊社は、テンプレートを現状有姿で利用者に提供します。弊社は、テンプレートの正確性、完全性および特定目的への適合性を含むあらゆる保証をいたしません。テンプレートの利用は、利用者の自己の責任により行って下さい。'
+2025-09-19 01:31:20,197	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='テンプレートについて、弊社は通常必要とされるレベルのウイルス感染のチェックを実施しておりますが、完全であることを保証するものではありません。'
+2025-09-19 01:31:20,197	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='利用者がテンプレートを利用した結果生じた損害については、株式会社日経BPは、一切責任を負いかねますのでご了承下さい。'
+2025-09-19 01:31:20,197	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='上記免責が、消費者契約法その他の法令により無効と判断される場合で、かつ、弊社に軽度の過失が認められるときであっても、弊社はそれにより直接かつ通常生じる範囲内の損害に限り責任を負い、その他の特別損害については責任を負いません。'
+2025-09-19 01:31:20,198	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,198	__main__	INFO	219	[IMAGE] Linked images_sample3/page_2.png (66% width)
+2025-09-19 01:31:20,198	__main__	INFO	97	Processing Slide 3 ...
+2025-09-19 01:31:20,198	__main__	INFO	120	[CHAPTER] New chapter: このテンプレートの使い方
+2025-09-19 01:31:20,199	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='フレームワークとは、情報の分析や問題の解決をする際に、思考を整理するための「型」。「型」に当てはめて考えることで、効率的かつ効果的に物事を考えることが出来る。'
+2025-09-19 01:31:20,199	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='フレームワークを実際に使えるようになるには、とにかく「使ってみる」ことが重要だ。'
+2025-09-19 01:31:20,199	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='ここでは、さまざまなフレームワークの「カタチ」に注目し、典型的な6パターンのテンプレートを用意した。まずは、どんな場面でどんな「カタチ」のフレームワークが役立つのか、試してみるところから始めよう。'
+2025-09-19 01:31:20,199	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='3'
+2025-09-19 01:31:20,200	__main__	INFO	152	[TEXT] level=0, font=12.0, total=1, color=#000000, text='フレームワークの基本6パターン'
+2025-09-19 01:31:20,200	__main__	INFO	167	[TABLE] Found Table 1
+2025-09-19 01:31:20,202	__main__	INFO	219	[IMAGE] Linked images_sample3/page_3.png (66% width)
+2025-09-19 01:31:20,202	__main__	INFO	97	Processing Slide 4 ...
+2025-09-19 01:31:20,202	__main__	INFO	120	[CHAPTER] New chapter: フレームワークテンプレート：ツリー型
+2025-09-19 01:31:20,203	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='活用ポイント：'
+2025-09-19 01:31:20,203	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='思考を論理的に整理することができる'
+2025-09-19 01:31:20,203	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='企業の組織図などの階層構造を表しやすい'
+2025-09-19 01:31:20,203	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='モノの分類を示す際にも便利'
+2025-09-19 01:31:20,204	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='レベル別に分類し、階層状に示す場合に使用'
+2025-09-19 01:31:20,204	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='4'
+2025-09-19 01:31:20,204	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,204	__main__	INFO	219	[IMAGE] Linked images_sample3/page_4.png (66% width)
+2025-09-19 01:31:20,205	__main__	INFO	97	Processing Slide 5 ...
+2025-09-19 01:31:20,205	__main__	INFO	120	[CHAPTER] New chapter: ツリー図要素追加方法
+2025-09-19 01:31:20,205	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='5'
+2025-09-19 01:31:20,206	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='ツリー図で該当の図形を選択しEnterキー・Tabキーで追加できます。'
+2025-09-19 01:31:20,207	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='カーソルを合わせEnterキー'
+2025-09-19 01:31:20,207	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='カーソルを合わせたまま、'
+2025-09-19 01:31:20,207	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='さらにTabキー'
+2025-09-19 01:31:20,208	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,208	__main__	INFO	219	[IMAGE] Linked images_sample3/page_5.png (66% width)
+2025-09-19 01:31:20,208	__main__	INFO	97	Processing Slide 6 ...
+2025-09-19 01:31:20,208	__main__	INFO	120	[CHAPTER] New chapter: フレームワークテンプレート：マトリックス型
+2025-09-19 01:31:20,209	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='活用ポイント：'
+2025-09-19 01:31:20,209	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='あまり項目を増やし過ぎない方が使いやすい（２×２、３×３くらいがベター）'
+2025-09-19 01:31:20,209	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='比較選択、優先順位づけ、現状分析などさまざまな課題に活用できる'
+2025-09-19 01:31:20,210	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='異なる2軸の組み合わせで示す場合に使用'
+2025-09-19 01:31:20,210	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='6'
+2025-09-19 01:31:20,210	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,210	__main__	INFO	219	[IMAGE] Linked images_sample3/page_6.png (66% width)
+2025-09-19 01:31:20,210	__main__	INFO	97	Processing Slide 7 ...
+2025-09-19 01:31:20,211	__main__	INFO	120	[CHAPTER] New chapter: フレームワークテンプレート：フロー型
+2025-09-19 01:31:20,211	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='活用ポイント：'
+2025-09-19 01:31:20,211	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='時系列や手順、連鎖など、流れがあるものを示すことができる'
+2025-09-19 01:31:20,211	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='左から右、もしくは上から下へ流れるように配置するのが基本'
+2025-09-19 01:31:20,212	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='メインとなる流れは何かに気をつけ、主流と支流の違いが分かるように書く'
+2025-09-19 01:31:20,212	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='時間的な流れを示す場合に使用'
+2025-09-19 01:31:20,212	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='7'
+2025-09-19 01:31:20,213	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,213	__main__	INFO	219	[IMAGE] Linked images_sample3/page_7.png (66% width)
+2025-09-19 01:31:20,213	__main__	INFO	97	Processing Slide 8 ...
+2025-09-19 01:31:20,213	__main__	INFO	120	[CHAPTER] New chapter: フレームワークテンプレート：サテライト型
+2025-09-19 01:31:20,214	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='活用ポイント：'
+2025-09-19 01:31:20,214	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='要素は互いに対等な関係で均衡を保っている'
+2025-09-19 01:31:20,214	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='ほかのフレームワークと組み合わせて使うことも多い'
+2025-09-19 01:31:20,214	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='相互の依存関係を示す場合に使用'
+2025-09-19 01:31:20,215	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='8'
+2025-09-19 01:31:20,215	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,215	__main__	INFO	219	[IMAGE] Linked images_sample3/page_8.png (66% width)
+2025-09-19 01:31:20,215	__main__	INFO	97	Processing Slide 9 ...
+2025-09-19 01:31:20,216	__main__	INFO	120	[CHAPTER] New chapter: フレームワークテンプレート：サイクル型
+2025-09-19 01:31:20,216	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='活用ポイント：'
+2025-09-19 01:31:20,217	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='サイクルは一度回転させて終わりではなく、何度もループさせる'
+2025-09-19 01:31:20,217	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='要素をマイナスな要素にすると、悪循環となる'
+2025-09-19 01:31:20,218	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='循環的な流れを示す場合に使用'
+2025-09-19 01:31:20,218	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='9'
+2025-09-19 01:31:20,218	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,218	__main__	INFO	219	[IMAGE] Linked images_sample3/page_9.png (66% width)
+2025-09-19 01:31:20,219	__main__	INFO	97	Processing Slide 10 ...
+2025-09-19 01:31:20,219	__main__	INFO	120	[CHAPTER] New chapter: フレームワークテンプレート：グラフ型
+2025-09-19 01:31:20,220	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='数量の変化を示す場合に使用'
+2025-09-19 01:31:20,220	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='10'
+2025-09-19 01:31:20,220	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,220	__main__	INFO	219	[IMAGE] Linked images_sample3/page_10.png (66% width)
+2025-09-19 01:31:20,220	__main__	INFO	97	Processing Slide 11 ...
+2025-09-19 01:31:20,221	__main__	INFO	120	[CHAPTER] New chapter: グラフ使用方法
+2025-09-19 01:31:20,221	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='グラフを選択して下さい。'
+2025-09-19 01:31:20,221	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='リボンから「グラフツール」→「デザイン」→「データの編集」を選択して下さい。'
+2025-09-19 01:31:20,221	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='↑データ編集中イメージ'
+2025-09-19 01:31:20,222	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='（増減できます）'
+2025-09-19 01:31:20,222	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='11'
+2025-09-19 01:31:20,222	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='その他、エクセルのグラフ'
+2025-09-19 01:31:20,223	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='と同様に編集できます。→'
+2025-09-19 01:31:20,223	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='エクセルでグラフのデータを編集することが可能です。'
+2025-09-19 01:31:20,223	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,223	__main__	INFO	219	[IMAGE] Linked images_sample3/page_11.png (66% width)
+2025-09-19 01:31:20,224	__main__	INFO	97	Processing Slide 12 ...
+2025-09-19 01:31:20,224	__main__	INFO	120	[CHAPTER] New chapter: テンプレートの使い方（実践フレームワーク）
+2025-09-19 01:31:20,224	__main__	INFO	152	[TEXT] level=0, font=12.0, total=1, color=#000000, text='実践フレームワーク6パターン'
+2025-09-19 01:31:20,225	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='「基本フレームワーク6パターン」それぞれの中から、具体的なビジネスの場面で即使える代表的なフレーム  　　  ワークをテンプレートにした。どれも有名なフレームワークなので、「名前は聞いたことがある」「見たこと  はある」という方も多いのではないだろうか。しかし、「知っている」と「実際に使える」ことには大きな  隔たりがあるものだ。ぜひ、積極的に活用し、自分のものにして、その効果を実感してほしい。'
+2025-09-19 01:31:20,225	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='このテンプレートには、普段からフレームワークを使っているAssocie読者の意見を取り入れ、より実践で活  用しやすい工夫を盛り込んでいる。フレームワークの解説をみて、テンプレートを試してみよう。'
+2025-09-19 01:31:20,226	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='12'
+2025-09-19 01:31:20,226	__main__	INFO	167	[TABLE] Found Table 1
+2025-09-19 01:31:20,228	__main__	INFO	219	[IMAGE] Linked images_sample3/page_12.png (66% width)
+2025-09-19 01:31:20,228	__main__	INFO	97	Processing Slide 13 ...
+2025-09-19 01:31:20,229	__main__	INFO	120	[CHAPTER] New chapter: ロジックツリー
+2025-09-19 01:31:20,230	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='ロジックツリーを使いこなすためのコツ'
+2025-09-19 01:31:20,230	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='上位層から下位層へ行くほど、要素が具体的になるようにする。'
+2025-09-19 01:31:20,231	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='同じ階層内では、要素のレベルをそろえる。'
+2025-09-19 01:31:20,231	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='同じ階層内の要素が「モレなく、ダブリなく」なっているようにする。'
+2025-09-19 01:31:20,232	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='ロジックツリーは、物事を論理的に考えるときに役立つ思考ツールである。'
+2025-09-19 01:31:20,232	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='目的によっていくつかの形態があるが、問題を解決する時に特に有用なのが、'
+2025-09-19 01:31:20,232	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='①原因を究明する「WHYツリー」'
+2025-09-19 01:31:20,233	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='②解決策を考える「HOWツリー」'
+2025-09-19 01:31:20,233	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='である。「WHYツリー」では、解決したい問題をツリーの最上位層に置き、そこから「なぜ？」という視点で要素を分解していくことで、問題の原因を見つけることができる。'
+2025-09-19 01:31:20,233	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「HOWツリー」では、問題を解決して達成したい事項をツリーの最上位層に置き、そこから「どのように？」という視点で要素を分解していくことで、具体的な解決策を導き出すことができる。'
+2025-09-19 01:31:20,233	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='また、ツリーの下位層から順に要素を入れていき最上位層で結論を導き出す、という使い方もできる。'
+2025-09-19 01:31:20,234	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='例）若手メンバーがチーム内でうまく機能しない'
+2025-09-19 01:31:20,234	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='13'
+2025-09-19 01:31:20,235	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='WHY'
+2025-09-19 01:31:20,235	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='WHY'
+2025-09-19 01:31:20,235	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='このテンプレートの解説'
+2025-09-19 01:31:20,236	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,236	__main__	INFO	219	[IMAGE] Linked images_sample3/page_13.png (66% width)
+2025-09-19 01:31:20,236	__main__	INFO	97	Processing Slide 14 ...
+2025-09-19 01:31:20,237	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='14'
+2025-09-19 01:31:20,237	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='同じ階層は同じレベルの内容に'
+2025-09-19 01:31:20,238	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='同じ階層は同じレベルの内容に'
+2025-09-19 01:31:20,238	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='解決したい問題'
+2025-09-19 01:31:20,238	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='or'
+2025-09-19 01:31:20,238	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='問題を解決して達成したい事項'
+2025-09-19 01:31:20,239	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='＜HOWツリー＞具体的な解決策は？：'
+2025-09-19 01:31:20,239	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='＜WHYツリー＞問題の原因は？：'
+2025-09-19 01:31:20,240	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,240	__main__	INFO	219	[IMAGE] Linked images_sample3/page_14.png (66% width)
+2025-09-19 01:31:20,240	__main__	INFO	97	Processing Slide 15 ...
+2025-09-19 01:31:20,240	__main__	INFO	120	[CHAPTER] New chapter: SWOT分析
+2025-09-19 01:31:20,241	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='SWOT分析を使いこなすためのコツ'
+2025-09-19 01:31:20,241	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='視点がぶれると異なる結果が出てしまうため、目標やターゲットを明確にしてから行う。'
+2025-09-19 01:31:20,241	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='要素のプラス、マイナスは表裏一体なのでどちらに配置するかは慎重に検討する。'
+2025-09-19 01:31:20,242	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='S・W・O・Tそれぞれの、時間の経過による変化も考慮して考える。'
+2025-09-19 01:31:20,242	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='SWOT分析は企業や事業の現状分析を行い今後の戦略を立てる際に使用するフレームワーク。'
+2025-09-19 01:31:20,242	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='まず、対象となる事柄を内部環境と外部環境に分け、それをさらにプラス要因とマイナス要因に分けて、現状を分析する。すると、'
+2025-09-19 01:31:20,243	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='内部環境×プラス要因=S （Strengths：強み）'
+2025-09-19 01:31:20,243	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='内部環境×マイナス要因=W （Weaknesses：弱み）'
+2025-09-19 01:31:20,243	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='外部環境×プラス要因=O （Opportunities：機会）'
+2025-09-19 01:31:20,243	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='外部環境×マイナス要因=T （Threats：脅威）'
+2025-09-19 01:31:20,243	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='の4点に整理することができる。'
+2025-09-19 01:31:20,244	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='整理したらS・W・O・Tの4要素をそれぞれ組み合わせると、'
+2025-09-19 01:31:20,244	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='S×O（強み×機会）=「積極化戦略」'
+2025-09-19 01:31:20,244	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='S×T（強み×脅威）=「差別化戦略」'
+2025-09-19 01:31:20,244	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='W×O（弱み×機会）=「弱点強化戦略」'
+2025-09-19 01:31:20,245	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='W×T（弱み×脅威）=「防衛策」'
+2025-09-19 01:31:20,245	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='というように、具体的な戦略を立てていくことができる。'
+2025-09-19 01:31:20,245	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='例）カフェ「スカンジナビアン・コーヒーショップ」'
+2025-09-19 01:31:20,246	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='15'
+2025-09-19 01:31:20,246	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='強み'
+2025-09-19 01:31:20,246	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(Strengths)'
+2025-09-19 01:31:20,246	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='弱み'
+2025-09-19 01:31:20,247	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(Weaknesses)'
+2025-09-19 01:31:20,247	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='機会'
+2025-09-19 01:31:20,247	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(Opportunities)'
+2025-09-19 01:31:20,247	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='脅威'
+2025-09-19 01:31:20,248	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(Threats)'
+2025-09-19 01:31:20,248	__main__	INFO	152	[TEXT] level=0, font=7.0, total=2, color=#000000, text='「積極化戦略」   ＝S×O・・・スカンジナビアンスタイルのコーヒーの認知度拡大のため宣伝をする。'
+2025-09-19 01:31:20,248	__main__	INFO	152	[TEXT] level=0, font=7.0, total=2, color=#000000, text='「差別化戦略」   ＝S×T・・・スカンジナビアンスタイルのコーヒーの需要喚起のため試飲コーナーを設ける。'
+2025-09-19 01:31:20,248	__main__	INFO	152	[TEXT] level=0, font=7.0, total=2, color=#000000, text='「弱点強化戦略」＝W×O・・・メディアに働きかけ珍しいコーヒースタイルを紹介。単価の高さへの不満を払拭。'
+2025-09-19 01:31:20,249	__main__	INFO	152	[TEXT] level=0, font=7.0, total=2, color=#000000, text='「防衛策」　      ＝W×T・・・席の椅子を、長居できない椅子に変更する。'
+2025-09-19 01:31:20,249	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='独自のスカンジナビアンスタイル のコーヒーを販売'
+2025-09-19 01:31:20,249	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='素材にもこだわったフードも豊富'
+2025-09-19 01:31:20,249	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='店内もくつろげる北欧風のインテ リア'
+2025-09-19 01:31:20,250	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='単価がやや高い'
+2025-09-19 01:31:20,250	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='長居しすぎるお客さんが多い'
+2025-09-19 01:31:20,250	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='町自体が最近メディアに取り上げられることが多い'
+2025-09-19 01:31:20,250	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='北欧ブームが再燃している'
+2025-09-19 01:31:20,251	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='北欧＝コーヒー先進国という認知があまりされていない'
+2025-09-19 01:31:20,251	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='近隣にチェーンのカフェがいくつかある'
+2025-09-19 01:31:20,251	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='このテンプレートの解説'
+2025-09-19 01:31:20,252	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,252	__main__	INFO	219	[IMAGE] Linked images_sample3/page_15.png (66% width)
+2025-09-19 01:31:20,252	__main__	INFO	97	Processing Slide 16 ...
+2025-09-19 01:31:20,252	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='16'
+2025-09-19 01:31:20,253	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='S×O（強み×機会）「積極化戦略」は'
+2025-09-19 01:31:20,253	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='S×T（強み×脅威）「差別化戦略」は'
+2025-09-19 01:31:20,254	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='W×O（弱み×機会）「弱点強化戦略」は'
+2025-09-19 01:31:20,254	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='W×T（弱み×脅威）「防衛策」は'
+2025-09-19 01:31:20,255	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='強み'
+2025-09-19 01:31:20,255	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(Strengths)'
+2025-09-19 01:31:20,255	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='弱み(Weaknesses)'
+2025-09-19 01:31:20,255	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='機会'
+2025-09-19 01:31:20,256	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(Opportunities)'
+2025-09-19 01:31:20,256	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='脅威'
+2025-09-19 01:31:20,256	__main__	INFO	152	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(Threats)'
+2025-09-19 01:31:20,256	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='＜クロスSWOT分析による戦略＞'
+2025-09-19 01:31:20,257	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,257	__main__	INFO	219	[IMAGE] Linked images_sample3/page_16.png (66% width)
+2025-09-19 01:31:20,257	__main__	INFO	97	Processing Slide 17 ...
+2025-09-19 01:31:20,258	__main__	INFO	120	[CHAPTER] New chapter: バリューチェーン
+2025-09-19 01:31:20,258	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='例）おもちゃメーカー「ヤマカワのバリューチェーン」'
+2025-09-19 01:31:20,258	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='17'
+2025-09-19 01:31:20,259	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='バリューチェーンを使いこなすためのコツ'
+2025-09-19 01:31:20,259	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='事業の特性に合わせて、各プロセスを柔軟に分解して分析していく。'
+2025-09-19 01:31:20,259	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「顧客の視点から見て」本当に価値のあるプロセスを見つけることが重要。'
+2025-09-19 01:31:20,259	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='自社内の活動だけでなく、顧客にとって必要な活動全てを対象とする方が有効な場合もある。'
+2025-09-19 01:31:20,260	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='バリューチェーンは、事業活動のどのプロセス（機能）に競争優位性があるかを見つけるのに役立つ分析ツール。'
+2025-09-19 01:31:20,260	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='事業活動をプロセスごとに分類し、価値を生み出すプロセス、競争力のあるプロセスがどこであるかを分析していく。'
+2025-09-19 01:31:20,260	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='まず、事業活動は、モノやサービスを顧客に提供することに直接かかわる「主活動」と、主活動を支援する「支援活動」に分ける。'
+2025-09-19 01:31:20,260	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='主活動は「購買物流」「製造」「出荷物流」「販売・マーケティング」「サービス」といったプロセスに、支援活動は「全般管理」「人事・労務管理」「技術開発」「調達活動」といったプロセスに分類していく。'
+2025-09-19 01:31:20,261	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='なお、市場や業種によってプロセスの分け方は異なるため、事業の特性に合わせて検討する。'
+2025-09-19 01:31:20,261	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='全般管理（インフラ）'
+2025-09-19 01:31:20,261	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='人事・労務管理'
+2025-09-19 01:31:20,261	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='技術開発'
+2025-09-19 01:31:20,262	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='調達活動'
+2025-09-19 01:31:20,262	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='支援活動'
+2025-09-19 01:31:20,262	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='主活動'
+2025-09-19 01:31:20,263	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='マージン'
+2025-09-19 01:31:20,263	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='このテンプレートの解説'
+2025-09-19 01:31:20,263	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,263	__main__	INFO	219	[IMAGE] Linked images_sample3/page_17.png (66% width)
+2025-09-19 01:31:20,264	__main__	INFO	97	Processing Slide 18 ...
+2025-09-19 01:31:20,264	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='テキスト'
+2025-09-19 01:31:20,265	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='テキスト'
+2025-09-19 01:31:20,265	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='テキスト'
+2025-09-19 01:31:20,265	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='テキスト'
+2025-09-19 01:31:20,266	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='18'
+2025-09-19 01:31:20,266	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='強みとなっている活動は？'
+2025-09-19 01:31:20,267	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='ボトルネックになっている活動は？'
+2025-09-19 01:31:20,268	__main__	INFO	152	[TEXT] level=0, font=13.0, total=1, color=#000000, text='テキスト'
+2025-09-19 01:31:20,268	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,268	__main__	INFO	219	[IMAGE] Linked images_sample3/page_18.png (66% width)
+2025-09-19 01:31:20,268	__main__	INFO	97	Processing Slide 19 ...
+2025-09-19 01:31:20,269	__main__	INFO	120	[CHAPTER] New chapter: 3C分析
+2025-09-19 01:31:20,269	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='例）国内家具メーカー「モク家具」'
+2025-09-19 01:31:20,270	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='3C分析を使いこなすためのコツ'
+2025-09-19 01:31:20,270	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='顧客・市場（Customer）」については、マーケット全体と具体的な顧客イメージの両面を捉えた方がよい。'
+2025-09-19 01:31:20,270	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='競合（Competitor）」は、同業他社にとらわれず、誰が本当の競争相手なのかに留意する。'
+2025-09-19 01:31:20,270	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='3C分析のゴールは、成功のカギ（KSF=Key Success Factor）を発見することである。'
+2025-09-19 01:31:20,271	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='3C分析は、「顧客・市場（Customer）」「競合（Competitor）」「自社（Company）」の3つの「C」を分析し、自社の戦略を立てるのに役立つフレームワーク。'
+2025-09-19 01:31:20,271	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「顧客」分析…購買人口の規模、市場の成長性、購買に影響を及ぼす要因などから、自社製品やサービスに対する潜在顧客を把握。'
+2025-09-19 01:31:20,271	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「競合」分析…自社の相対的な強みや弱みを明確にするために、競合他社の数やシェア、方向性や業績などを分析。'
+2025-09-19 01:31:20,272	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「自社」分析…自社の経営資源や企業活動について、業績や戦略、競合優位性のある差別化ポイントなどから把握。'
+2025-09-19 01:31:20,272	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='以上の3Cの分析結果をベースに、自社が業界内で勝つための成功要因を見つけ出す。'
+2025-09-19 01:31:20,272	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='19'
+2025-09-19 01:31:20,272	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='外資系企業の参入で、新たに市場が作られている'
+2025-09-19 01:31:20,273	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='インテリアへの熱が高まっている'
+2025-09-19 01:31:20,273	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='これまでのような女性主導ではなく、男性に決定権があるケースも増えている'
+2025-09-19 01:31:20,273	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='男女問わずに受け入れられるデザイン力がある'
+2025-09-19 01:31:20,273	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='アフターフォローやメンテナンスに定評がある'
+2025-09-19 01:31:20,274	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='作りが丁寧でしっかりしている'
+2025-09-19 01:31:20,274	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='デザインにも力を入れている'
+2025-09-19 01:31:20,274	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='作りはやや大雑把'
+2025-09-19 01:31:20,274	__main__	INFO	152	[TEXT] level=0, font=6.0, total=3, color=#000000, text='イメージ先行で、日本の家庭には合わないものもある'
+2025-09-19 01:31:20,275	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='このテンプレートの解説'
+2025-09-19 01:31:20,275	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,275	__main__	INFO	219	[IMAGE] Linked images_sample3/page_19.png (66% width)
+2025-09-19 01:31:20,275	__main__	INFO	97	Processing Slide 20 ...
+2025-09-19 01:31:20,276	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='20'
+2025-09-19 01:31:20,276	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='顧客は何を望んでいるか？'
+2025-09-19 01:31:20,276	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='市場は今後どうなるか？'
+2025-09-19 01:31:20,277	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='競合はどういう強みを持つか？'
+2025-09-19 01:31:20,277	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='顧客・市場'
+2025-09-19 01:31:20,277	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='Customer'
+2025-09-19 01:31:20,278	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='規模、成長性、ニーズ'
+2025-09-19 01:31:20,278	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='購買行動、構造変化など'
+2025-09-19 01:31:20,278	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='自社'
+2025-09-19 01:31:20,278	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='Company'
+2025-09-19 01:31:20,278	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='シェア、ブランド、'
+2025-09-19 01:31:20,279	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='技術力、販売力、競争相手など'
+2025-09-19 01:31:20,279	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='競合'
+2025-09-19 01:31:20,279	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='Competitor'
+2025-09-19 01:31:20,279	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='寡占度、参入難易度'
+2025-09-19 01:31:20,280	__main__	INFO	152	[TEXT] level=0, font=10.0, total=2, color=#000000, text='価格競争、競争相手など'
+2025-09-19 01:31:20,280	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,280	__main__	INFO	219	[IMAGE] Linked images_sample3/page_20.png (66% width)
+2025-09-19 01:31:20,280	__main__	INFO	97	Processing Slide 21 ...
+2025-09-19 01:31:20,281	__main__	INFO	120	[CHAPTER] New chapter: PDCA
+2025-09-19 01:31:20,281	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='PDCAを使いこなすためのコツ'
+2025-09-19 01:31:20,282	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='成果を正確に検証するためにも、目標は必ず数値化する。'
+2025-09-19 01:31:20,282	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='何度もサイクルを継続してこそ、価値がある。'
+2025-09-19 01:31:20,283	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「評価」と「改善」の工程は特にしっかり行う。'
+2025-09-19 01:31:20,283	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='PDCAは、「計画（Plan）」「実行（Do）」「評価（Check）」「改善（Act）」の4段階を繰り返すことによって、'
+2025-09-19 01:31:20,283	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='プロジェクトや業務の改善を継続的に行うためのツール。'
+2025-09-19 01:31:20,283	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「計画（Plan）」…目標を設定し、それを実現するための計画を策定する。'
+2025-09-19 01:31:20,284	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「実行（Do）」…計画を実行する。'
+2025-09-19 01:31:20,284	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「評価（Check）」…計画通り実行されているか確認する。'
+2025-09-19 01:31:20,284	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「改善（Act）」…計画に沿っていない部分に対し必要な措置を行う。'
+2025-09-19 01:31:20,284	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='の4つのサイクルを1周したら、また「計画（Plan）」につなげ、スパイラル状に循環させていくことで、成果を高めていく。'
+2025-09-19 01:31:20,285	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='21'
+2025-09-19 01:31:20,285	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='例）ネットショップの売り上げアップに向けて'
+2025-09-19 01:31:20,285	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='このテンプレートの解説'
+2025-09-19 01:31:20,286	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,286	__main__	INFO	219	[IMAGE] Linked images_sample3/page_21.png (66% width)
+2025-09-19 01:31:20,286	__main__	INFO	97	Processing Slide 22 ...
+2025-09-19 01:31:20,287	__main__	INFO	152	[TEXT] level=0, font=11.0, total=1, color=#000000, text='目標を設定して、それを実現するための'
+2025-09-19 01:31:20,287	__main__	INFO	152	[TEXT] level=0, font=11.0, total=1, color=#000000, text='プロセスを設計（修正）する'
+2025-09-19 01:31:20,287	__main__	INFO	152	[TEXT] level=0, font=11.0, total=1, color=#000000, text='計画を実施する'
+2025-09-19 01:31:20,287	__main__	INFO	152	[TEXT] level=0, font=11.0, total=1, color=#000000, text='パフォーマンスを測定・評価し、目標と比較するなど分析を行う'
+2025-09-19 01:31:20,288	__main__	INFO	152	[TEXT] level=0, font=11.0, total=1, color=#000000, text='プロセスの継続的改善や向上に必要な措置を実施する'
+2025-09-19 01:31:20,288	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='22'
+2025-09-19 01:31:20,288	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='次のPlanは？'
+2025-09-19 01:31:20,289	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='次のDoは？'
+2025-09-19 01:31:20,290	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='次のCheckは？'
+2025-09-19 01:31:20,290	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='次のActは？'
+2025-09-19 01:31:20,291	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,291	__main__	INFO	219	[IMAGE] Linked images_sample3/page_22.png (66% width)
+2025-09-19 01:31:20,291	__main__	INFO	97	Processing Slide 23 ...
+2025-09-19 01:31:20,292	__main__	INFO	120	[CHAPTER] New chapter: PLC
+2025-09-19 01:31:20,292	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='PLCを使いこなすための3つのコツ'
+2025-09-19 01:31:20,292	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='すべての製品が典型的なS字型になるとは限らないことに留意。'
+2025-09-19 01:31:20,293	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='業界や製品によってPLCのタイプは異なるため、複数の商品について分析して参考にした方がよい。'
+2025-09-19 01:31:20,293	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='思い込みで「○○期」と決めつけるのはNG。'
+2025-09-19 01:31:20,294	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='PLC（プロダクトライフサイクル）は、製品のライフサイクルに沿って事業戦略やマーケティング戦略を立てるときに使うフレームワーク。'
+2025-09-19 01:31:20,294	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='ある製品が市場に登場してから消えていくまでを、「導入期」「成長期」「成熟期」「衰退期」の4つのステージに分けて考え、売り上げと利益の変遷をグラフで示す。一般的な製品では、グラフは左図のようなS字カーブを描く。'
+2025-09-19 01:31:20,294	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='4つのステージの詳細は、下記のとおり。'
+2025-09-19 01:31:20,294	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「導入期」…製品が市場に投入される。とにかく「認知」されることが重要なので、認知度を高めていくための戦略と資金が必要。'
+2025-09-19 01:31:20,295	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「成長期」…買い手に認知されて、売り上げが急速に伸びる。相次ぐ新規参入企業に打ち勝つために、設備や営業強化などのさらなる資金が必要。'
+2025-09-19 01:31:20,295	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「成熟期」…需要が落ち着き、売上の伸びが鈍化する。シェアは安定するが価格競争が激しくなる。'
+2025-09-19 01:31:20,295	__main__	INFO	152	[TEXT] level=0, font=9.0, total=2, color=#000000, text='「衰退期」…市場が縮小傾向となり、売り上げが低下。資金需要は少ないが、撤退のタイミングを検討する時期。'
+2025-09-19 01:31:20,296	__main__	INFO	152	[TEXT] level=0, font=14.0, total=1, color=#000000, text='例）美白化粧水「snow white」'
+2025-09-19 01:31:20,296	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='23'
+2025-09-19 01:31:20,296	__main__	INFO	152	[TEXT] level=0, font=16.0, total=0, color=#000000, text='このテンプレートの解説'
+2025-09-19 01:31:20,297	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,297	__main__	INFO	219	[IMAGE] Linked images_sample3/page_23.png (66% width)
+2025-09-19 01:31:20,297	__main__	INFO	97	Processing Slide 24 ...
+2025-09-19 01:31:20,298	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='24'
+2025-09-19 01:31:20,298	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='「導入期」'
+2025-09-19 01:31:20,298	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='「成長期」'
+2025-09-19 01:31:20,299	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='「成熟期」'
+2025-09-19 01:31:20,299	__main__	INFO	152	[TEXT] level=0, font=18, total=0, color=#000000, text='「衰退期」'
+2025-09-19 01:31:20,300	__main__	INFO	210	[TABLE] No tables found
+2025-09-19 01:31:20,300	__main__	INFO	219	[IMAGE] Linked images_sample3/page_24.png (66% width)
+2025-09-19 01:31:20,300	__main__	INFO	231	Markdown saved to /home/yuta/ppt2md/sample3.md

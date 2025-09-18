@@ -1,0 +1,88 @@
+2025-09-19 01:02:40,003	__main__	INFO	52	Loading presentation: sample2.pptx
+2025-09-19 01:02:40,031	__main__	INFO	61	Processing Slide 1 ...
+2025-09-19 01:02:40,032	__main__	INFO	73	[CHAPTER] New chapter: プレゼン資料の作成で使える情報量の多い表のテンプレート
+2025-09-19 01:02:40,032	__main__	INFO	115	[TEXT] level=0, font=18, total=0, color=#000000, text='https://raku-pre.com/'
+2025-09-19 01:02:40,033	__main__	INFO	115	[TEXT] level=0, font=12.0, total=1, color=#000000, text='本ファイルのスライドは個人・商用目的ともに無料でご自由に利用いただけます。また、カスタマイズもご自由にいただきます。'
+2025-09-19 01:02:40,033	__main__	INFO	115	[TEXT] level=0, font=12.0, total=1, color=#000000, text='ただし、本ファイル自体の商用を目的とした大量の再配布は、原則禁止させていただいております。再配布をご検討の際には、サイト内のお問い合わせフォーム（https://raku-pre.com/contact/）よりご連絡いただきますようお願いいたします。'
+2025-09-19 01:02:40,034	__main__	INFO	115	[TEXT] level=0, font=12.0, total=1, color=#4D4D4D, text='フリー素材の画像は一部差し換え、削除しています。'
+2025-09-19 01:02:40,034	__main__	INFO	179	[TABLE] No tables found
+2025-09-19 01:02:40,034	__main__	INFO	187	[IMAGE] Linked images_sample2/page_1.png (66% width)
+2025-09-19 01:02:40,034	__main__	INFO	61	Processing Slide 2 ...
+2025-09-19 01:02:40,035	__main__	INFO	73	[CHAPTER] New chapter: 今期取り組みと残課題
+2025-09-19 01:02:40,035	__main__	INFO	120	[TEXT] No text boxes found
+2025-09-19 01:02:40,035	__main__	INFO	130	[TABLE] Found Table 1
+2025-09-19 01:02:40,040	__main__	INFO	187	[IMAGE] Linked images_sample2/page_2.png (66% width)
+2025-09-19 01:02:40,040	__main__	INFO	61	Processing Slide 3 ...
+2025-09-19 01:02:40,041	__main__	INFO	73	[CHAPTER] New chapter: 今期業績のハイライト
+2025-09-19 01:02:40,041	__main__	INFO	115	[TEXT] level=0, font=18, total=0, color=#000000, text='全ての製品で大幅な売上成長を達成'
+2025-09-19 01:02:40,041	__main__	INFO	115	[TEXT] level=0, font=18, total=0, color=#000000, text='各製品が収益化フェーズに達し、営業利益率は9％超で推移'
+2025-09-19 01:02:40,042	__main__	INFO	115	[TEXT] level=0, font=12.0, total=1, color=#000000, text='売上+11%'
+2025-09-19 01:02:40,042	__main__	INFO	115	[TEXT] level=0, font=12.0, total=1, color=#000000, text='利益+18%'
+2025-09-19 01:02:40,042	__main__	INFO	115	[TEXT] level=0, font=12.0, total=1, color=#000000, text='企業数360社超'
+2025-09-19 01:02:40,043	__main__	INFO	130	[TABLE] Found Table 1
+2025-09-19 01:02:40,046	__main__	INFO	187	[IMAGE] Linked images_sample2/page_3.png (66% width)
+2025-09-19 01:02:40,046	__main__	INFO	61	Processing Slide 4 ...
+2025-09-19 01:02:40,046	__main__	INFO	73	[CHAPTER] New chapter: 次年度施策の選定状況
+2025-09-19 01:02:40,047	__main__	INFO	115	[TEXT] level=0, font=16.0, total=0, color=#000000, text='各チームで優先取り組み施策（②⑤⑦⑧⑫⑬⑮⑱）を選定。その他施策は推進部と協議し次回までに選定予定。'
+2025-09-19 01:02:40,047	__main__	INFO	130	[TABLE] Found Table 1
+2025-09-19 01:02:40,057	__main__	INFO	187	[IMAGE] Linked images_sample2/page_4.png (66% width)
+2025-09-19 01:02:40,058	__main__	INFO	61	Processing Slide 5 ...
+2025-09-19 01:02:40,058	__main__	INFO	76	[TITLE] Slide title (level 2): 次年度施策の選定状況
+2025-09-19 01:02:40,058	__main__	INFO	115	[TEXT] level=0, font=16.0, total=0, color=#000000, text='費用体効率で選定した結果、次年度実施施策は③、④、⑦、⑫、⑭、⑯、⑱となります。'
+2025-09-19 01:02:40,059	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Long'
+2025-09-19 01:02:40,059	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Short'
+2025-09-19 01:02:40,059	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Short'
+2025-09-19 01:02:40,060	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,060	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,060	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,061	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,061	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Long'
+2025-09-19 01:02:40,061	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Long'
+2025-09-19 01:02:40,061	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Long'
+2025-09-19 01:02:40,062	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,062	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Short'
+2025-09-19 01:02:40,062	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Long'
+2025-09-19 01:02:40,064	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Short'
+2025-09-19 01:02:40,064	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Long'
+2025-09-19 01:02:40,065	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Short'
+2025-09-19 01:02:40,065	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,066	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,066	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,066	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,067	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,067	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,067	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,068	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,068	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,068	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,068	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,069	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,069	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,069	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,070	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,070	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,070	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,070	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,071	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,071	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,071	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,071	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,072	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,072	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,072	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,073	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,073	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,073	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,073	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,074	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,074	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,074	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,074	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,075	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,075	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,075	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Mid'
+2025-09-19 01:02:40,075	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Low'
+2025-09-19 01:02:40,076	__main__	INFO	115	[TEXT] level=0, font=10.5, total=2, color=#000000, text='High'
+2025-09-19 01:02:40,076	__main__	INFO	130	[TABLE] Found Table 1
+2025-09-19 01:02:40,083	__main__	INFO	187	[IMAGE] Linked images_sample2/page_5.png (66% width)
+2025-09-19 01:02:40,084	__main__	INFO	199	Markdown saved to /home/yuta/ppt2md/sample2.md

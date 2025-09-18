@@ -1,0 +1,3 @@
+2025-09-19 01:29:13,120	__main__	INFO	89	Loading presentation: sample3sec.pptx
+2025-09-19 01:29:13,155	__main__	WARNING	70	[SECTION] Could not parse sections: 'Package' object has no attribute 'blob'
+2025-09-19 01:29:13,155	__main__	INFO	104	Processing Slide 1 ...

@@ -9,12 +9,12 @@ import logging
 from customLogger import customLogger
 log = customLogger(__name__)
 
-# 画像表示サイズ（Markdownで表示するパーセント）
+# 画像サイズ（Markdownでの表示パーセント）
 IMAGE_SIZE = 66
 
-# フォントサイズ基準と段階（小さいフォントは段落レベルを上げる）
-BASE_FONT_PT = 18
-STEP_PT = 4
+# フォントサイズ基準と段階
+BASE_FONT_PT = 18  # 基準フォントサイズ（pt）
+STEP_PT = 4        # この差で箇条書きレベルを1段階追加
 
 # ========================
 # 安全にフォント色取得
@@ -22,7 +22,7 @@ STEP_PT = 4
 def get_font_color_hex(run):
     """
     run から RGB フォント色を取得する関数
-    - run が None の場合やテーマカラー (_SchemeColor) の場合は黒にフォールバック
+    - run が None または属性取得不可の場合は黒 (#000000) にフォールバック
     - RGB取得可能な場合は '#RRGGBB' 形式で返す
     """
     if not run:
@@ -32,28 +32,30 @@ def get_font_color_hex(run):
             rgb = run.font.color.rgb
             return f"#{rgb[0]:02X}{rgb[1]:02X}{rgb[2]:02X}"
     except AttributeError:
-        # _SchemeColorなどRGBが取得できない場合
+        # _SchemeColor などRGBが直接取得できない場合
         pass
     return "#000000"
 
 # ========================
-# PPTX → Markdown 変換関数
+# PPTX → Markdown 変換
 # ========================
-def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="images"):
+def pptx_to_markdown(pptx_path="DLF.pptx",
+                      md_path="slides.md",
+                      image_dir="images",
+                      use_font_color=True,
+                      use_table_font_level=True):
     """
     PowerPoint(.pptx) を Markdown に変換する関数
-    - スライドタイトルはレベル1または2の見出し
-    - テキストボックスや表内テキストは段落レベル＋フォントサイズで箇条書きレベルを調整
-    - フォント色をMarkdownに反映
-    - スライド最後に画像リンクを追加
+    - use_font_color: Trueでフォント色を反映
+    - use_table_font_level: Trueで表内テキストも段落レベル・フォントサイズを考慮
     """
     log.info(f"Loading presentation: {pptx_path}")
-    prs = Presentation(pptx_path)  # PPTX読み込み
-    md_lines = []  # Markdown出力用リスト
-    prev_title = None  # 前スライドのタイトル保持（重複回避用）
+    prs = Presentation(pptx_path)  # PPTXファイルを読み込み
+    md_lines = []                  # Markdown行を格納するリスト
+    prev_title = None              # 前スライドのタイトル（重複判定用）
 
     # ------------------------
-    # スライドごとの処理
+    # スライド単位で処理
     # ------------------------
     for slide_idx, slide in enumerate(prs.slides, start=1):
         log.info(f"Processing Slide {slide_idx} ...")
@@ -65,12 +67,12 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
         if slide.shapes.title and slide.shapes.title.text.strip():
             current_title = slide.shapes.title.text.strip()
 
-        # 前スライドとタイトルが異なる場合はレベル1見出し、それ以外はレベル2
+        # タイトルの重複判定
         if current_title and current_title != prev_title:
-            md_lines.append(f"# {current_title}\n")
+            md_lines.append(f"# {current_title}\n")  # 新章はレベル1見出し
             log.info(f"[CHAPTER] New chapter: {current_title}")
         elif current_title:
-            md_lines.append(f"## {current_title}\n")
+            md_lines.append(f"## {current_title}\n")  # 重複タイトルはレベル2見出し
             log.info(f"[TITLE] Slide title (level 2): {current_title}")
         else:
             log.info("[TITLE] No title found")
@@ -81,38 +83,37 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
         # ------------------------
         text_lines = []
         for shape in slide.shapes:
+            # タイトル以外のテキストボックスで、表でない場合
             if shape.has_text_frame and shape != slide.shapes.title and not shape.has_table:
-                # テキストフレーム内の段落ごとに処理
                 for paragraph in shape.text_frame.paragraphs:
                     text = paragraph.text.strip()
                     if not text:
-                        continue
+                        continue  # 空段落はスキップ
 
                     # 段落レベル（PowerPointのアウトラインレベル）
                     level = paragraph.level if paragraph.level is not None else 0
 
-                    # フォントサイズ取得（未指定はBASE_FONT_PTに）
+                    # フォントサイズ取得（未指定の場合はBASE_FONT_PT）
                     font_size = None
                     if paragraph.runs and paragraph.runs[0].font.size:
                         font_size = paragraph.runs[0].font.size.pt
                     if font_size is None:
                         font_size = BASE_FONT_PT
 
-                    # フォントサイズが小さい場合は箇条書きレベルを追加
+                    # 小さいフォントの場合は箇条書きレベルを追加
                     extra_level = 0
                     if font_size < BASE_FONT_PT:
                         extra_level = (BASE_FONT_PT - int(font_size)) // STEP_PT
                     total_level = level + extra_level
                     indent = "  " * total_level  # Markdown用インデント
 
-                    # フォント色取得（テーマカラーでも安全に処理）
+                    # フォント色取得（オプション）
                     color_hex = get_font_color_hex(paragraph.runs[0]) if paragraph.runs else "#000000"
-
-                    # Markdown形式の箇条書き作成（色付きspanを使用）
-                    text_md = f'<span style="color:{color_hex}">{text}</span>'
+                    text_md = f'<span style="color:{color_hex}">{text}</span>' if use_font_color else text
                     text_lines.append(f"{indent}- {text_md}")
 
                     log.info(f"[TEXT] level={level}, font={font_size}, total={total_level}, color={color_hex}, text='{text}'")
+
         if text_lines:
             md_lines.append("\n".join(text_lines) + "\n")
         else:
@@ -130,16 +131,16 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
 
                 md_lines.append(f"## Table {table_count}\n")
 
-                # rowsをリスト化して安全にスライス可能に
+                # rowsをリスト化して安全にスライス
                 rows = list(table.rows)
 
-                # ヘッダー行
+                # ヘッダー行をMarkdown形式で出力
                 if rows:
                     headers = [cell.text.strip() or "" for cell in rows[0].cells]
                     md_lines.append("| " + " | ".join(headers) + " |")
                     md_lines.append("| " + " | ".join(["---"] * len(headers)) + " |")
 
-                # データ行
+                # データ行処理
                 for row_idx, row in enumerate(rows[1:], start=1):
                     row_cells_md = []
                     for cell_idx, cell in enumerate(row.cells, start=1):
@@ -150,25 +151,27 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
                                 if not text:
                                     continue
 
-                                level = paragraph.level if paragraph.level is not None else 0
-                                font_size = None
-                                if paragraph.runs and paragraph.runs[0].font.size:
-                                    font_size = paragraph.runs[0].font.size.pt
-                                if font_size is None:
-                                    font_size = BASE_FONT_PT
-
-                                extra_level = 0
-                                if font_size < BASE_FONT_PT:
-                                    extra_level = (BASE_FONT_PT - int(font_size)) // STEP_PT
-                                total_level = level + extra_level
-                                indent = "  " * total_level
+                                # 表内段落もオプションでレベル・フォントサイズ考慮
+                                if use_table_font_level:
+                                    level = paragraph.level if paragraph.level is not None else 0
+                                    font_size = None
+                                    if paragraph.runs and paragraph.runs[0].font.size:
+                                        font_size = paragraph.runs[0].font.size.pt
+                                    if font_size is None:
+                                        font_size = BASE_FONT_PT
+                                    extra_level = 0
+                                    if font_size < BASE_FONT_PT:
+                                        extra_level = (BASE_FONT_PT - int(font_size)) // STEP_PT
+                                    total_level = level + extra_level
+                                    indent = "  " * total_level
+                                else:
+                                    indent = ""
 
                                 color_hex = get_font_color_hex(paragraph.runs[0]) if paragraph.runs else "#000000"
-                                text_md = f'<span style="color:{color_hex}">{text}</span>'
+                                text_md = f'<span style="color:{color_hex}">{text}</span>' if use_font_color else text
                                 cell_lines.append(f"{indent}- {text_md}")
 
-                                log.info(f"[TABLE TEXT] row={row_idx}, cell={cell_idx}, "
-                                         f"level={level}, font={font_size}, total={total_level}, color={color_hex}, text='{text}'")
+                        # 複数段落を改行で結合
                         row_cells_md.append("<br>".join(cell_lines) if cell_lines else "")
                     md_lines.append("| " + " | ".join(row_cells_md) + " |")
                 md_lines.append("")
@@ -180,6 +183,7 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
         # ------------------------
         image_path = os.path.join(image_dir, f"page_{slide_idx}.png")
         if os.path.exists(image_path):
+            md_lines.append(f'{image_path}\n')
             md_lines.append(f'<img src="{image_path}" alt="Slide {slide_idx}" width="{IMAGE_SIZE}%">\n')
             log.info(f"[IMAGE] Linked {image_path} ({IMAGE_SIZE}% width)")
         else:
@@ -189,24 +193,29 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
         md_lines.append("\n---\n")
 
     # ------------------------
-    # Markdown 保存
+    # Markdown保存
     # ------------------------
     with open(md_path, "w", encoding="utf-8") as f:
         f.write("\n".join(md_lines))
     log.info(f"Markdown saved to {os.path.abspath(md_path)}")
 
 
-# ========================
+# ------------------------
 # コマンドライン実行対応
-# ========================
+# ------------------------
 if __name__ == '__main__':
+    print("########### pptx2Markdown Converter ###########\n")
+
     if len(sys.argv) < 2:
-        print("Usage: python script.py <PPTXファイル名（拡張子なし）>")
+        print(f"Usage: $ python {os.path.basename(__file__)} <PPTXファイル名（拡張子なし）>")
         sys.exit(1)
     inputFile = sys.argv[1]
 
+    # オプション例：フォント色反映あり、表内段落レベル考慮あり
     pptx_to_markdown(
         pptx_path=f"{inputFile}.pptx",
         md_path=f"{inputFile}.md",
-        image_dir=f"images_{inputFile}"
+        image_dir=f"images_{inputFile}",
+        use_font_color=False,
+        use_table_font_level=False
     )
