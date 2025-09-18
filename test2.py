@@ -4,34 +4,57 @@ import sys
 import logging
 
 # ------------------------
-# logging 設定
+# ログ設定
 # ------------------------
 from customLogger import customLogger
 log = customLogger(__name__)
 
-# 画像表示サイズ（%）
+# 画像表示サイズ（Markdownで表示するパーセント）
 IMAGE_SIZE = 66
 
-# フォントサイズ基準と段階
+# フォントサイズ基準と段階（小さいフォントは段落レベルを上げる）
 BASE_FONT_PT = 18
 STEP_PT = 4
+
+# ========================
+# 安全にフォント色取得
+# ========================
+def get_font_color_hex(run):
+    """
+    run から RGB フォント色を取得する関数
+    - run が None の場合やテーマカラー (_SchemeColor) の場合は黒にフォールバック
+    - RGB取得可能な場合は '#RRGGBB' 形式で返す
+    """
+    if not run:
+        return "#000000"
+    try:
+        if run.font.color and run.font.color.rgb:
+            rgb = run.font.color.rgb
+            return f"#{rgb[0]:02X}{rgb[1]:02X}{rgb[2]:02X}"
+    except AttributeError:
+        # _SchemeColorなどRGBが取得できない場合
+        pass
+    return "#000000"
 
 # ========================
 # PPTX → Markdown 変換関数
 # ========================
 def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="images"):
     """
-    PPTX を Markdown に変換
-    - タイトル変更時のみレベル1見出し
-    - その他のテキストはレベル2以下
-    - 各スライドの最後に対応する画像リンクを作成
-    - 表内部のテキストも段落レベル＋フォントサイズで箇条書きレベルを調整
+    PowerPoint(.pptx) を Markdown に変換する関数
+    - スライドタイトルはレベル1または2の見出し
+    - テキストボックスや表内テキストは段落レベル＋フォントサイズで箇条書きレベルを調整
+    - フォント色をMarkdownに反映
+    - スライド最後に画像リンクを追加
     """
     log.info(f"Loading presentation: {pptx_path}")
-    prs = Presentation(pptx_path)
-    md_lines = []
-    prev_title = None
+    prs = Presentation(pptx_path)  # PPTX読み込み
+    md_lines = []  # Markdown出力用リスト
+    prev_title = None  # 前スライドのタイトル保持（重複回避用）
 
+    # ------------------------
+    # スライドごとの処理
+    # ------------------------
     for slide_idx, slide in enumerate(prs.slides, start=1):
         log.info(f"Processing Slide {slide_idx} ...")
 
@@ -42,6 +65,7 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
         if slide.shapes.title and slide.shapes.title.text.strip():
             current_title = slide.shapes.title.text.strip()
 
+        # 前スライドとタイトルが異なる場合はレベル1見出し、それ以外はレベル2
         if current_title and current_title != prev_title:
             md_lines.append(f"# {current_title}\n")
             log.info(f"[CHAPTER] New chapter: {current_title}")
@@ -50,7 +74,6 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
             log.info(f"[TITLE] Slide title (level 2): {current_title}")
         else:
             log.info("[TITLE] No title found")
-
         prev_title = current_title
 
         # ------------------------
@@ -59,39 +82,44 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
         text_lines = []
         for shape in slide.shapes:
             if shape.has_text_frame and shape != slide.shapes.title and not shape.has_table:
+                # テキストフレーム内の段落ごとに処理
                 for paragraph in shape.text_frame.paragraphs:
                     text = paragraph.text.strip()
                     if not text:
                         continue
 
-                    # 段落レベル
+                    # 段落レベル（PowerPointのアウトラインレベル）
                     level = paragraph.level if paragraph.level is not None else 0
 
-                    # フォントサイズ
+                    # フォントサイズ取得（未指定はBASE_FONT_PTに）
                     font_size = None
                     if paragraph.runs and paragraph.runs[0].font.size:
                         font_size = paragraph.runs[0].font.size.pt
                     if font_size is None:
                         font_size = BASE_FONT_PT
 
-                    # 箇条書きレベル計算
+                    # フォントサイズが小さい場合は箇条書きレベルを追加
                     extra_level = 0
                     if font_size < BASE_FONT_PT:
                         extra_level = (BASE_FONT_PT - int(font_size)) // STEP_PT
-
                     total_level = level + extra_level
-                    indent = "  " * total_level
-                    text_lines.append(f"{indent}- {text}")
+                    indent = "  " * total_level  # Markdown用インデント
 
-                    log.info(f"[TEXT] level={level}, font={font_size}, total={total_level}, text='{text}'")
+                    # フォント色取得（テーマカラーでも安全に処理）
+                    color_hex = get_font_color_hex(paragraph.runs[0]) if paragraph.runs else "#000000"
 
+                    # Markdown形式の箇条書き作成（色付きspanを使用）
+                    text_md = f'<span style="color:{color_hex}">{text}</span>'
+                    text_lines.append(f"{indent}- {text_md}")
+
+                    log.info(f"[TEXT] level={level}, font={font_size}, total={total_level}, color={color_hex}, text='{text}'")
         if text_lines:
             md_lines.append("\n".join(text_lines) + "\n")
         else:
             log.info("[TEXT] No text boxes found")
 
         # ------------------------
-        # 表処理（段落レベル＋フォントサイズ対応）
+        # 表処理
         # ------------------------
         table_count = 0
         for shape in slide.shapes:
@@ -102,18 +130,16 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
 
                 md_lines.append(f"## Table {table_count}\n")
 
-                # rows を list に変換して安全にスライス
+                # rowsをリスト化して安全にスライス可能に
                 rows = list(table.rows)
 
-                # ヘッダー行作成
+                # ヘッダー行
                 if rows:
-                    headers = []
-                    for cell in rows[0].cells:
-                        headers.append(cell.text.strip() or "")
+                    headers = [cell.text.strip() or "" for cell in rows[0].cells]
                     md_lines.append("| " + " | ".join(headers) + " |")
                     md_lines.append("| " + " | ".join(["---"] * len(headers)) + " |")
 
-                # データ行処理
+                # データ行
                 for row_idx, row in enumerate(rows[1:], start=1):
                     row_cells_md = []
                     for cell_idx, cell in enumerate(row.cells, start=1):
@@ -124,39 +150,33 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
                                 if not text:
                                     continue
 
-                                # 段落レベル
                                 level = paragraph.level if paragraph.level is not None else 0
-
-                                # フォントサイズ
                                 font_size = None
                                 if paragraph.runs and paragraph.runs[0].font.size:
                                     font_size = paragraph.runs[0].font.size.pt
                                 if font_size is None:
                                     font_size = BASE_FONT_PT
 
-                                # 箇条書きレベル計算
                                 extra_level = 0
                                 if font_size < BASE_FONT_PT:
                                     extra_level = (BASE_FONT_PT - int(font_size)) // STEP_PT
-
                                 total_level = level + extra_level
                                 indent = "  " * total_level
 
-                                cell_lines.append(f"{indent}- {text}")
+                                color_hex = get_font_color_hex(paragraph.runs[0]) if paragraph.runs else "#000000"
+                                text_md = f'<span style="color:{color_hex}">{text}</span>'
+                                cell_lines.append(f"{indent}- {text_md}")
 
                                 log.info(f"[TABLE TEXT] row={row_idx}, cell={cell_idx}, "
-                                         f"level={level}, font={font_size}, total={total_level}, text='{text}'")
-
+                                         f"level={level}, font={font_size}, total={total_level}, color={color_hex}, text='{text}'")
                         row_cells_md.append("<br>".join(cell_lines) if cell_lines else "")
                     md_lines.append("| " + " | ".join(row_cells_md) + " |")
-
-                md_lines.append("")  # 空行
-
+                md_lines.append("")
         if table_count == 0:
             log.info("[TABLE] No tables found")
 
         # ------------------------
-        # 画像リンクを最後に追加
+        # 画像リンク追加
         # ------------------------
         image_path = os.path.join(image_dir, f"page_{slide_idx}.png")
         if os.path.exists(image_path):
@@ -168,12 +188,11 @@ def pptx_to_markdown(pptx_path="DLF.pptx", md_path="slides.md", image_dir="image
         # スライド区切り
         md_lines.append("\n---\n")
 
-    # ========================
+    # ------------------------
     # Markdown 保存
-    # ========================
+    # ------------------------
     with open(md_path, "w", encoding="utf-8") as f:
         f.write("\n".join(md_lines))
-
     log.info(f"Markdown saved to {os.path.abspath(md_path)}")
 
 
@@ -184,7 +203,6 @@ if __name__ == '__main__':
     if len(sys.argv) < 2:
         print("Usage: python script.py <PPTXファイル名（拡張子なし）>")
         sys.exit(1)
-
     inputFile = sys.argv[1]
 
     pptx_to_markdown(

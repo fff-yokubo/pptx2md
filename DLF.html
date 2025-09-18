@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DLF.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<img src="images_DLF/page_1.png" alt="Slide 1" width="66%">
+<hr>
+<h1 id="%EF%BC%93%E5%B1%A4%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AE%E5%AE%9F%E8%A3%85">３層ニューラルネットワークの実装</h1>
+<ul>
+<li><span style="color:#000000">あああ</span>
+<ul>
+<li><span style="color:#000000">信号伝達(入力層→第１層)</span></li>
+<li><span style="color:#000000">次層</span></li>
+<li><span style="color:#000000">前層</span></li>
+<li><span style="color:#000000">層</span></li>
+<li><span style="color:#000000">行列サイズ:</span></li>
+<li><span style="color:#000000">(1 x N) * (N x M) + (1 x M)</span></li>
+</ul>
+</li>
+</ul>
+<img src="images_DLF/page_2.png" alt="Slide 2" width="66%">
+<hr>
+<h1 id="%EF%BC%93%E5%B1%A4%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%83%AFaaa%E3%83%BC%E3%82%AF%E3%81%AE%E5%AE%9F%E8%A3%85">３層ニューラルネットワaaaークの実装</h1>
+<ul>
+<li><span style="color:#000000">信号伝達(入力層→第１層)</span></li>
+<li><span style="color:#000000">次層</span></li>
+<li><span style="color:#000000">前層</span></li>
+<li><span style="color:#000000">層</span>
+<ul>
+<li><span style="color:#000000">行列サイズ:</span></li>
+<li><span style="color:#000000">(1 x N) * (N x M) + (1 x M)</span></li>
+<li><span style="color:#000000">活性化関数</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">1. 入力層→第１層</span></li>
+<li><span style="color:#000000">2. 第１層→第2層</span></li>
+<li><span style="color:#000000">3. 第2層→出力層</span></li>
+<li><span style="color:#000000">ソフトマックス関数</span></li>
+</ul>
+<img src="images_DLF/page_3.png" alt="Slide 3" width="66%">
+<hr>
+<h1 id="%E3%83%90%E3%83%83%E3%83%81%E5%87%A6%E7%90%86-%E8%A4%87%E6%95%B0%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E5%87%A6%E7%90%86%E3%81%99%E3%82%8B">バッチ処理	複数データをまとめて処理する。</h1>
+<ul>
+<li><span style="color:#000000">1 x 784</span></li>
+<li><span style="color:#000000">784 x 50</span></li>
+<li><span style="color:#000000">50 x 100</span></li>
+<li><span style="color:#000000">100 x 10</span></li>
+<li><span style="color:#000000">10</span></li>
+<li><span style="color:#000000">N x 784</span></li>
+<li><span style="color:#000000">784 x 50</span></li>
+<li><span style="color:#000000">50 x 100</span></li>
+<li><span style="color:#000000">100 x 10</span></li>
+<li><span style="color:#000000">N x 10</span></li>
+<li><span style="color:#000000">処理時間比較</span></li>
+</ul>
+<img src="images_DLF/page_4.png" alt="Slide 4" width="66%">
+<hr>
+<ul>
+<li><span style="color:#000000">Serial</span></li>
+</ul>
+<img src="images_DLF/page_5.png" alt="Slide 5" width="66%">
+<hr>
+<h1 id="%E6%89%8B%E6%9B%B8%E3%81%8D%E6%95%B0%E5%AD%97%E8%AA%8D%E8%AD%98">手書き数字認識</h1>
+<ul>
+<li><span style="color:#000000">MNISTデータセット</span>
+<ul>
+<li><span style="color:#000000">0」～「9」の手書き数字の画像データセット</span></li>
+<li><span style="color:#000000">6万枚の訓練データ用（画像とラベル）</span></li>
+<li><span style="color:#000000">1万枚のテストデータ用（画像とラベル）</span></li>
+<li><span style="color:#000000">合計7万枚</span></li>
+<li><span style="color:#000000">ファイル構成</span></li>
+<li><span style="color:#000000">・train-images-idx3-ubyte.gz： 訓練データ用の画像（6万枚）</span></li>
+<li><span style="color:#000000">・train-labels-idx1-ubyte.gz： 訓練データ用のラベル（6万枚）</span></li>
+<li><span style="color:#000000">・t10k-images-idx3-ubyte.gz： テスト用の画像（1万枚）</span></li>
+<li><span style="color:#000000">・t10k-labels-idx1-ubyte.gz： テスト用のラベル（1万枚）</span></li>
+<li><span style="color:#000000">注意: .jpgのような一般的な画像ファイルではなく、独自のフォーマットを持つ単一画像データになっている。</span></li>
+<li><span style="color:#000000">load_mnist</span>
+<ul>
+<li><span style="color:#000000">ラベル別件数</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">X_train: 28x28の画像(flattenにより784)が6万枚。</span></li>
+</ul>
+</li>
+</ul>
+<h2 id="table-1">Table 1</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>func</th>
+<th></th>
+<th></th>
+<th>処理内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>- <span style="color:#000000">1</span></td>
+<td>- <span style="color:#000000">load_mnist</span></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>- <span style="color:#000000">1-1</span></td>
+<td></td>
+<td>- <span style="color:#000000">init_mnist</span></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>- <span style="color:#000000">1-1-1</span></td>
+<td></td>
+<td></td>
+<td>- <span style="color:#000000">download_mnist</span></td>
+<td>- <span style="color:#000000">対象ファイルをダウンロード</span></td>
+</tr>
+<tr>
+<td>- <span style="color:#000000">1-1-1</span></td>
+<td></td>
+<td></td>
+<td>- <span style="color:#000000">_convert_numpy</span></td>
+<td>- <span style="color:#000000">バイナリ→numpy-arrayに変換</span></td>
+</tr>
+<tr>
+<td>- <span style="color:#000000">1-1-1</span></td>
+<td></td>
+<td></td>
+<td>- <span style="color:#000000">pickle.dump</span></td>
+<td>- <span style="color:#000000">生成されたnumpy-arrayをpickleファイル化。</span></td>
+</tr>
+<tr>
+<td>- <span style="color:#000000">1-2</span></td>
+<td></td>
+<td>- <span style="color:#000000">normalize</span></td>
+<td></td>
+<td>- <span style="color:#000000">各セルの値を255で割って正規化する</span></td>
+</tr>
+<tr>
+<td>- <span style="color:#000000">1-3</span></td>
+<td></td>
+<td>- <span style="color:#000000">flatten</span></td>
+<td></td>
+<td>- <span style="color:#000000">1次元に変換する</span></td>
+</tr>
+</tbody>
+</table>
+<img src="images_DLF/page_6.png" alt="Slide 6" width="66%">
+<hr>
+<h1 id="%E6%90%8D%E5%A4%B1%E9%96%A2%E6%95%B0">損失関数</h1>
+<ul>
+<li><span style="color:#000000">二乗和誤差</span></li>
+<li><span style="color:#000000">交差エントロピー誤差</span>
+<ul>
+<li><span style="color:#000000">y=0の場合にlog0 → - ∞ により、</span></li>
+<li><span style="color:#000000">値が不正(nan)となる対策として</span></li>
+<li><span style="color:#000000">オフセットδ(=1e-7)を追加する。</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">ミニバッチ学習</span></li>
+<li><span style="color:#000000">訓練データ1件に対する損失関数</span></li>
+<li><span style="color:#000000">訓練データn件に対する損失関数の総和/データ点数</span></li>
+</ul>
+<img src="images_DLF/page_7.png" alt="Slide 7" width="66%">
+<hr>
+<h1 id="%E6%95%B0%E5%80%A4%E5%BE%AE%E5%88%86-%E5%8B%BE%E9%85%8D">数値微分-勾配</h1>
+<ul>
+<li><span style="color:#000000">に対し、x,y = a, bで勾配を求める場合</span></li>
+<li><span style="color:#000000">解析的</span>
+<ul>
+<li><span style="color:#000000">数値微分</span></li>
+<li><span style="color:#000000">X: [a,b]として</span></li>
+<li><span style="color:#000000">Idx = 0</span></li>
+<li><span style="color:#000000">前方</span></li>
+<li><span style="color:#000000">tmp_val = x[0] = a</span></li>
+<li><span style="color:#000000">a = a + h</span></li>
+<li><span style="color:#000000">fxh1 = f(x) = f(a+h, b)</span></li>
+<li><span style="color:#000000">後方</span></li>
+<li><span style="color:#000000">a = tmp_val – h # tmp_valは当初のa</span></li>
+<li><span style="color:#000000">fxh2 = f(a-h, b)</span></li>
+<li><span style="color:#000000">grad[0] = [f(a+h,b) – f(a-h,b) ]/ 2h</span></li>
+<li><span style="color:#000000">a = tmp_val #aを当初の値に戻す</span></li>
+<li><span style="color:#000000">Idx = 1</span></li>
+<li><span style="color:#000000">前方</span></li>
+<li><span style="color:#000000">tmp_val = x[1] = b</span></li>
+<li><span style="color:#000000">b = b + h</span></li>
+<li><span style="color:#000000">fxh1 = f(x) = f(a, b + h)</span></li>
+<li><span style="color:#000000">後方</span></li>
+<li><span style="color:#000000">b = b – h # tmp_valは当初のb</span></li>
+<li><span style="color:#000000">fxh2 = f(a, b-h)</span></li>
+<li><span style="color:#000000">grad[1] = [f(a,b+h) – f(a,b-h) ]/ 2h</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">numerical_grad(f, (a,b)):</span></li>
+<li><span style="color:#000000">[f(a+h,b) – f(a-h,b) ]/ 2h, [f(a,b+h) – f(a,b-h) ]/ 2h</span></li>
+</ul>
+<img src="images_DLF/page_8.png" alt="Slide 8" width="66%">
+<hr>
+<h1 id="%E5%8B%BE%E9%85%8D%E6%B3%95">勾配法</h1>
+<ul>
+<li><span style="color:#000000">最適なパラメタ(損失関数が最小値を取るときのパラメタ)を探す</span>
+<ul>
+<li><span style="color:#000000">最小値</span>
+<ul>
+<li><span style="color:#000000">考え方</span></li>
+<li><span style="color:#000000">探索地点をx0とするとき、</span></li>
+<li><span style="color:#000000">X0における傾き(s = 勾配 ∂x f) を算出。</span></li>
+<li><span style="color:#000000">傾きが負　(&lt;0)</span></li>
+<li><span style="color:#000000">正の方向に進むと、値はもっと小さくできる可能性</span></li>
+<li><span style="color:#000000">→次の探索地点は正の方向に進める</span></li>
+<li><span style="color:#000000">傾きが正 (&gt;0)</span></li>
+<li><span style="color:#000000">正の方向に進むと値は増える。</span></li>
+<li><span style="color:#000000">負の方向に戻ると値は小さくできる</span></li>
+<li><span style="color:#000000">→　次の探索地点は負の方向に戻る。</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">学習率</span>
+<ul>
+<li><span style="color:#000000">1回の学習でどれだけパラメタを更新すべきか</span></li>
+<li><span style="color:#000000">(学習すべきか)を決定する</span></li>
+<li><span style="color:#000000">多すぎても少なすぎてもNG</span></li>
+<li><span style="color:#000000">学習率: 0.1</span></li>
+<li><span style="color:#000000">学習率: 0.01</span></li>
+<li><span style="color:#000000">学習率: 0.9</span></li>
+<li><span style="color:#000000">到達できず</span></li>
+<li><span style="color:#000000">F = x^2 + y^2 の最小値検出: 20ステップ</span></li>
+<li><span style="color:#000000">最小値(0,0)に到達</span></li>
+<li><span style="color:#000000">オーバーシュートしているが、収束</span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<img src="images_DLF/page_9.png" alt="Slide 9" width="66%">
+<hr>
+<h1 id="%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E5%8B%BE%E9%85%8D">ニューラルネットワークに対する勾配</h1>
+<ul>
+<li><span style="color:#000000">形状2x3、　重みWのニューラルネットワークにおける</span></li>
+<li><span style="color:#000000">損失関数Lの勾配の算出</span>
+<ul>
+<li><span style="color:#000000">重みをガウス分布で初期化。</span></li>
+<li><span style="color:#000000">z = Wx</span></li>
+<li><span style="color:#000000">Y = softmax(z)</span></li>
+</ul>
+</li>
+</ul>
+<img src="images_DLF/page_10.png" alt="Slide 10" width="66%">
+<hr>
+<h1 id="%E3%83%9F%E3%83%8B%E3%83%90%E3%83%83%E3%83%81%E5%AD%A6%E7%BF%92">ミニバッチ学習</h1>
+<ul>
+<li><span style="color:#000000">考え方</span></li>
+<li><span style="color:#000000">以降の処理をiters_num(=10,000)回繰り返し</span></li>
+<li><span style="color:#000000">1.		学習/正解データ(train_size=60,000個)からbatch_size(=100)個を取り出し</span></li>
+<li><span style="color:#000000">2.		勾配計算</span></li>
+<li><span style="color:#000000">3.		パラメタ更新</span></li>
+<li><span style="color:#000000">4. 	効果確認</span></li>
+<li><span style="color:#000000">→　述べ1,000,000回(iterms_num x batch_size)の処理を繰り返し</span></li>
+<li><span style="color:#000000">学習が進むほど精度が上がっていく</span></li>
+<li><span style="color:#000000">学習データ</span></li>
+<li><span style="color:#000000">(60,000個)</span></li>
+<li><span style="color:#000000">正解データ</span></li>
+<li><span style="color:#000000">(60,000個)</span></li>
+<li><span style="color:#000000">エポック</span></li>
+<li><span style="color:#000000">訓練データをすべて使いきったときの回数</span></li>
+<li><span style="color:#000000">60,000 / 100 = 600回ごとに1エポックになる。</span></li>
+</ul>
+<img src="images_DLF/page_11.png" alt="Slide 11" width="66%">
+<hr>
+<h1 id="%E9%80%86%E8%AA%A4%E5%B7%AE%E4%BC%9D%E6%90%AC%E6%B3%95-%E8%80%83%E3%81%88%E6%96%B9">逆誤差伝搬法: 考え方</h1>
+<ul>
+<li><span style="color:#000000">計算グラフ</span>
+<ul>
+<li><span style="color:#000000">計算過程をグラフ(ノード、エッジ)によって表したもの。</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">順方向</span></li>
+<li><span style="color:#000000">目的</span>
+<ul>
+<li><span style="color:#000000">機械学習で用いられる「勾配降下法」で算出する、	勾配の数値計算(微分)の処理速度が遅いため、効率よく解くために導入する。</span>
+<ul>
+<li><span style="color:#000000">順方向の考え方</span></li>
+<li><span style="color:#000000">100円のりんごを2個購入する。</span></li>
+<li><span style="color:#000000">消費税10%がかかる場合、合計金額は？</span></li>
+<li><span style="color:#000000">逆方向</span></li>
+<li><span style="color:#000000">りんごの値段(x)が値上がりした場合、</span></li>
+<li><span style="color:#000000">最終的な合計金額y=f(x,y)にどのように影響するか？</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">微分法に於ける連鎖律</span></li>
+<li><span style="color:#000000">複数の関数が合成された合成関数を微分するとき、</span></li>
+<li><span style="color:#000000">その導関数がそれぞれの導関数の積で与えられるという関係式のこと。</span></li>
+<li><span style="color:#000000">→　各計算(関数)をノードに分解し、それぞれの微分の積を計算するもの</span></li>
+</ul>
+</li>
+</ul>
+<img src="images_DLF/page_12.png" alt="Slide 12" width="66%">
+<hr>
+<h1 id="%E9%80%86%E8%AA%A4%E5%B7%AE%E4%BC%9D%E6%90%AC%E6%B3%95-%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95">逆誤差伝搬法: 実装方法</h1>
+<ul>
+<li><span style="color:#000000">加算レイヤ</span></li>
+<li><span style="color:#000000">各ノードを「レイヤー」という概念で実装、それらを連結することで計算グラフを構築</span>
+<ul>
+<li><span style="color:#000000">乗算レイヤ</span></li>
+<li><span style="color:#000000">シグモイド関数レイヤ</span></li>
+</ul>
+</li>
+<li><span style="color:#000000">あああ</span></li>
+<li><span style="color:#000000">xが∂xだけ変化したときの損失関数Lの誤差　∂L /∂xは、∂L / ∂yを用いて、</span></li>
+<li><span style="color:#000000">x</span></li>
+<li><span style="color:#000000">+</span></li>
+<li><span style="color:#000000">B</span></li>
+<li><span style="color:#000000">W</span></li>
+<li><span style="color:#000000">X</span></li>
+<li><span style="color:#000000">Y</span></li>
+<li><span style="color:#000000">+</span></li>
+<li><span style="color:#000000">Z</span>
+<ul>
+<li><span style="color:#000000">RELU関数</span></li>
+</ul>
+</li>
+</ul>
+<img src="images_DLF/page_13.png" alt="Slide 13" width="66%">
+<hr>
+<h2 id="%E9%80%86%E8%AA%A4%E5%B7%AE%E4%BC%9D%E6%90%AC%E6%B3%95-%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95">逆誤差伝搬法: 実装方法</h2>
+<ul>
+<li><span style="color:#000000">Affineレイヤ</span></li>
+<li><span style="color:#000000">各ノードを「レイヤー」という概念で実装、それらを連結することで計算グラフを構築</span></li>
+<li><span style="color:#000000">xが∂xだけ変化したときの損失関数Lの誤差　∂L /∂xは、∂L / ∂yを用いて、</span></li>
+<li><span style="color:#000000">x</span></li>
+<li><span style="color:#000000">+</span></li>
+<li><span style="color:#000000">B</span></li>
+<li><span style="color:#000000">W</span></li>
+<li><span style="color:#000000">X</span></li>
+<li><span style="color:#000000">Y</span></li>
+<li><span style="color:#000000">+</span></li>
+<li><span style="color:#000000">Z</span></li>
+</ul>
+<img src="images_DLF/page_14.png" alt="Slide 14" width="66%">
+<hr>
+<img src="images_DLF/page_15.png" alt="Slide 15" width="66%">
+<hr>
+<h1 id="%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0">パラメータの更新</h1>
+<ul>
+<li><span style="color:#000000">確率的勾配降下法: SGD(stochastic gradient descent)</span></li>
+<li><span style="color:#000000">モーメンタム: SGDに移動平均を導入したもの</span></li>
+<li><span style="color:#000000">確率的勾配降下法: SGD(stochastic gradient descent)</span></li>
+</ul>
+<img src="images_DLF/page_16.png" alt="Slide 16" width="66%">
+<hr>
+<img src="images_DLF/page_17.png" alt="Slide 17" width="66%">
+<hr>
+<img src="images_DLF/page_18.png" alt="Slide 18" width="66%">
+<hr>
+<h1 id="%E9%81%8E%E5%AD%A6%E7%BF%92">過学習:</h1>
+<ul>
+<li><span style="color:#000000">確率的勾配降下法</span></li>
+<li><span style="color:#000000">SGD(stochastic gradient descent)</span></li>
+<li><span style="color:#000000">モーメンタム</span></li>
+<li><span style="color:#000000">SGDに移動平均を導入したもの</span></li>
+<li><span style="color:#000000">Weight_decay = 0.1</span></li>
+<li><span style="color:#000000">Weight_decay = 0</span>
+<ul>
+<li><span style="color:#000000">訓練データだけに適用しすぎてしまい、</span></li>
+<li><span style="color:#000000">訓練データに含まれない他のデータにはうまく対応できない状態</span></li>
+</ul>
+</li>
+</ul>
+<img src="images_DLF/page_19.png" alt="Slide 19" width="66%">
+<hr>
+
+</body>
+</html>

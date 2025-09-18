@@ -1,0 +1,273 @@
+2025-09-19 00:55:25,051	__main__	INFO	29	Loading presentation: DLF.pptx
+2025-09-19 00:55:25,091	__main__	INFO	35	Processing Slide 1 ...
+2025-09-19 00:55:25,091	__main__	INFO	46	[TITLE] No title found
+2025-09-19 00:55:25,092	__main__	INFO	74	[TEXT] No text boxes found
+2025-09-19 00:55:25,092	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,092	__main__	INFO	122	[IMAGE] Linked images_DLF/page_1.png (66% width)
+2025-09-19 00:55:25,092	__main__	INFO	35	Processing Slide 2 ...
+2025-09-19 00:55:25,092	__main__	INFO	41	[CHAPTER] New chapter: ３層ニューラルネットワークの実装
+2025-09-19 00:55:25,093	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='あああ'
+2025-09-19 00:55:25,095	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='信号伝達(入力層→第１層)'
+2025-09-19 00:55:25,095	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='次層'
+2025-09-19 00:55:25,096	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='前層'
+2025-09-19 00:55:25,096	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='層'
+2025-09-19 00:55:25,096	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='行列サイズ:'
+2025-09-19 00:55:25,097	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='(1 x N) * (N x M) + (1 x M)'
+2025-09-19 00:55:25,098	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,098	__main__	INFO	122	[IMAGE] Linked images_DLF/page_2.png (66% width)
+2025-09-19 00:55:25,098	__main__	INFO	35	Processing Slide 3 ...
+2025-09-19 00:55:25,099	__main__	INFO	41	[CHAPTER] New chapter: ３層ニューラルネットワaaaークの実装
+2025-09-19 00:55:25,101	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='信号伝達(入力層→第１層)'
+2025-09-19 00:55:25,101	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='次層'
+2025-09-19 00:55:25,101	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='前層'
+2025-09-19 00:55:25,102	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='層'
+2025-09-19 00:55:25,102	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='行列サイズ:'
+2025-09-19 00:55:25,102	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(1 x N) * (N x M) + (1 x M)'
+2025-09-19 00:55:25,103	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='活性化関数'
+2025-09-19 00:55:25,103	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='1. 入力層→第１層'
+2025-09-19 00:55:25,104	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='2. 第１層→第2層'
+2025-09-19 00:55:25,104	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='3. 第2層→出力層'
+2025-09-19 00:55:25,104	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='ソフトマックス関数'
+2025-09-19 00:55:25,106	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,106	__main__	INFO	122	[IMAGE] Linked images_DLF/page_3.png (66% width)
+2025-09-19 00:55:25,106	__main__	INFO	35	Processing Slide 4 ...
+2025-09-19 00:55:25,106	__main__	INFO	41	[CHAPTER] New chapter: バッチ処理	複数データをまとめて処理する。
+2025-09-19 00:55:25,107	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='1 x 784'
+2025-09-19 00:55:25,107	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='784 x 50'
+2025-09-19 00:55:25,107	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='50 x 100'
+2025-09-19 00:55:25,108	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='100 x 10'
+2025-09-19 00:55:25,108	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='10'
+2025-09-19 00:55:25,108	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='N x 784'
+2025-09-19 00:55:25,109	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='784 x 50'
+2025-09-19 00:55:25,109	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='50 x 100'
+2025-09-19 00:55:25,109	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='100 x 10'
+2025-09-19 00:55:25,110	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='N x 10'
+2025-09-19 00:55:25,110	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='処理時間比較'
+2025-09-19 00:55:25,111	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,111	__main__	INFO	122	[IMAGE] Linked images_DLF/page_4.png (66% width)
+2025-09-19 00:55:25,111	__main__	INFO	35	Processing Slide 5 ...
+2025-09-19 00:55:25,111	__main__	INFO	46	[TITLE] No title found
+2025-09-19 00:55:25,112	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='Serial'
+2025-09-19 00:55:25,112	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,112	__main__	INFO	122	[IMAGE] Linked images_DLF/page_5.png (66% width)
+2025-09-19 00:55:25,112	__main__	INFO	35	Processing Slide 6 ...
+2025-09-19 00:55:25,113	__main__	INFO	41	[CHAPTER] New chapter: 手書き数字認識
+2025-09-19 00:55:25,113	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='MNISTデータセット'
+2025-09-19 00:55:25,113	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='0」～「9」の手書き数字の画像データセット'
+2025-09-19 00:55:25,113	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='6万枚の訓練データ用（画像とラベル）'
+2025-09-19 00:55:25,114	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='1万枚のテストデータ用（画像とラベル）'
+2025-09-19 00:55:25,114	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='合計7万枚'
+2025-09-19 00:55:25,114	__main__	INFO	70	[TEXT] level=1, font=16.0, total=1, color=#000000, text='ファイル構成'
+2025-09-19 00:55:25,114	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='・train-images-idx3-ubyte.gz： 訓練データ用の画像（6万枚）'
+2025-09-19 00:55:25,114	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='・train-labels-idx1-ubyte.gz： 訓練データ用のラベル（6万枚）'
+2025-09-19 00:55:25,115	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='・t10k-images-idx3-ubyte.gz： テスト用の画像（1万枚）'
+2025-09-19 00:55:25,115	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='・t10k-labels-idx1-ubyte.gz： テスト用のラベル（1万枚）'
+2025-09-19 00:55:25,115	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='注意: .jpgのような一般的な画像ファイルではなく、独自のフォーマットを持つ単一画像データになっている。'
+2025-09-19 00:55:25,116	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='load_mnist'
+2025-09-19 00:55:25,116	__main__	INFO	70	[TEXT] level=0, font=10.0, total=2, color=#000000, text='ラベル別件数'
+2025-09-19 00:55:25,117	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='X_train: 28x28の画像(flattenにより784)が6万枚。'
+2025-09-19 00:55:25,117	__main__	INFO	81	[TABLE] Found Table 1
+2025-09-19 00:55:25,117	__main__	INFO	111	[TABLE TEXT] row=1, cell=1, level=0, font=11.0, total=1, color=#000000, text='1'
+2025-09-19 00:55:25,118	__main__	INFO	111	[TABLE TEXT] row=1, cell=2, level=0, font=11.0, total=1, color=#000000, text='load_mnist'
+2025-09-19 00:55:25,118	__main__	INFO	111	[TABLE TEXT] row=2, cell=1, level=0, font=11.0, total=1, color=#000000, text='1-1'
+2025-09-19 00:55:25,118	__main__	INFO	111	[TABLE TEXT] row=2, cell=3, level=0, font=11.0, total=1, color=#000000, text='init_mnist'
+2025-09-19 00:55:25,118	__main__	INFO	111	[TABLE TEXT] row=3, cell=1, level=0, font=11.0, total=1, color=#000000, text='1-1-1'
+2025-09-19 00:55:25,118	__main__	INFO	111	[TABLE TEXT] row=3, cell=4, level=0, font=11.0, total=1, color=#000000, text='download_mnist'
+2025-09-19 00:55:25,119	__main__	INFO	111	[TABLE TEXT] row=3, cell=5, level=0, font=11.0, total=1, color=#000000, text='対象ファイルをダウンロード'
+2025-09-19 00:55:25,119	__main__	INFO	111	[TABLE TEXT] row=4, cell=1, level=0, font=11.0, total=1, color=#000000, text='1-1-1'
+2025-09-19 00:55:25,119	__main__	INFO	111	[TABLE TEXT] row=4, cell=4, level=0, font=11.0, total=1, color=#000000, text='_convert_numpy'
+2025-09-19 00:55:25,119	__main__	INFO	111	[TABLE TEXT] row=4, cell=5, level=0, font=11.0, total=1, color=#000000, text='バイナリ→numpy-arrayに変換'
+2025-09-19 00:55:25,120	__main__	INFO	111	[TABLE TEXT] row=5, cell=1, level=0, font=11.0, total=1, color=#000000, text='1-1-1'
+2025-09-19 00:55:25,120	__main__	INFO	111	[TABLE TEXT] row=5, cell=4, level=0, font=11.0, total=1, color=#000000, text='pickle.dump'
+2025-09-19 00:55:25,120	__main__	INFO	111	[TABLE TEXT] row=5, cell=5, level=0, font=11.0, total=1, color=#000000, text='生成されたnumpy-arrayをpickleファイル化。'
+2025-09-19 00:55:25,120	__main__	INFO	111	[TABLE TEXT] row=6, cell=1, level=0, font=11.0, total=1, color=#000000, text='1-2'
+2025-09-19 00:55:25,120	__main__	INFO	111	[TABLE TEXT] row=6, cell=3, level=0, font=11.0, total=1, color=#000000, text='normalize'
+2025-09-19 00:55:25,121	__main__	INFO	111	[TABLE TEXT] row=6, cell=5, level=0, font=11.0, total=1, color=#000000, text='各セルの値を255で割って正規化する'
+2025-09-19 00:55:25,121	__main__	INFO	111	[TABLE TEXT] row=7, cell=1, level=0, font=11.0, total=1, color=#000000, text='1-3'
+2025-09-19 00:55:25,121	__main__	INFO	111	[TABLE TEXT] row=7, cell=3, level=0, font=11.0, total=1, color=#000000, text='flatten'
+2025-09-19 00:55:25,121	__main__	INFO	111	[TABLE TEXT] row=7, cell=5, level=0, font=11.0, total=1, color=#000000, text='1次元に変換する'
+2025-09-19 00:55:25,121	__main__	INFO	122	[IMAGE] Linked images_DLF/page_6.png (66% width)
+2025-09-19 00:55:25,121	__main__	INFO	35	Processing Slide 7 ...
+2025-09-19 00:55:25,122	__main__	INFO	41	[CHAPTER] New chapter: 損失関数
+2025-09-19 00:55:25,122	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='二乗和誤差'
+2025-09-19 00:55:25,123	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='交差エントロピー誤差'
+2025-09-19 00:55:25,123	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='y=0の場合にlog0 → - ∞ により、'
+2025-09-19 00:55:25,123	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='値が不正(nan)となる対策として'
+2025-09-19 00:55:25,124	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='オフセットδ(=1e-7)を追加する。'
+2025-09-19 00:55:25,124	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='ミニバッチ学習'
+2025-09-19 00:55:25,125	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='訓練データ1件に対する損失関数'
+2025-09-19 00:55:25,125	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='訓練データn件に対する損失関数の総和/データ点数'
+2025-09-19 00:55:25,126	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,126	__main__	INFO	122	[IMAGE] Linked images_DLF/page_7.png (66% width)
+2025-09-19 00:55:25,126	__main__	INFO	35	Processing Slide 8 ...
+2025-09-19 00:55:25,126	__main__	INFO	41	[CHAPTER] New chapter: 数値微分-勾配
+2025-09-19 00:55:25,127	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='に対し、x,y = a, bで勾配を求める場合'
+2025-09-19 00:55:25,127	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='解析的'
+2025-09-19 00:55:25,127	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='数値微分'
+2025-09-19 00:55:25,127	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='X: [a,b]として'
+2025-09-19 00:55:25,128	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Idx = 0'
+2025-09-19 00:55:25,128	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='前方'
+2025-09-19 00:55:25,128	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='tmp_val = x[0] = a'
+2025-09-19 00:55:25,128	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='a = a + h'
+2025-09-19 00:55:25,129	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='fxh1 = f(x) = f(a+h, b)'
+2025-09-19 00:55:25,129	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='後方'
+2025-09-19 00:55:25,129	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='a = tmp_val – h # tmp_valは当初のa'
+2025-09-19 00:55:25,129	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='fxh2 = f(a-h, b)'
+2025-09-19 00:55:25,130	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='grad[0] = [f(a+h,b) – f(a-h,b) ]/ 2h'
+2025-09-19 00:55:25,130	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='a = tmp_val #aを当初の値に戻す'
+2025-09-19 00:55:25,130	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='Idx = 1'
+2025-09-19 00:55:25,130	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='前方'
+2025-09-19 00:55:25,131	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='tmp_val = x[1] = b'
+2025-09-19 00:55:25,131	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='b = b + h'
+2025-09-19 00:55:25,131	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='fxh1 = f(x) = f(a, b + h)'
+2025-09-19 00:55:25,131	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='後方'
+2025-09-19 00:55:25,132	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='b = b – h # tmp_valは当初のb'
+2025-09-19 00:55:25,132	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='fxh2 = f(a, b-h)'
+2025-09-19 00:55:25,132	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='grad[1] = [f(a,b+h) – f(a,b-h) ]/ 2h'
+2025-09-19 00:55:25,133	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='numerical_grad(f, (a,b)):'
+2025-09-19 00:55:25,133	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='[f(a+h,b) – f(a-h,b) ]/ 2h, [f(a,b+h) – f(a,b-h) ]/ 2h'
+2025-09-19 00:55:25,133	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,133	__main__	INFO	122	[IMAGE] Linked images_DLF/page_8.png (66% width)
+2025-09-19 00:55:25,133	__main__	INFO	35	Processing Slide 9 ...
+2025-09-19 00:55:25,134	__main__	INFO	41	[CHAPTER] New chapter: 勾配法
+2025-09-19 00:55:25,134	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='最適なパラメタ(損失関数が最小値を取るときのパラメタ)を探す'
+2025-09-19 00:55:25,135	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='最小値'
+2025-09-19 00:55:25,135	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='考え方'
+2025-09-19 00:55:25,135	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='探索地点をx0とするとき、'
+2025-09-19 00:55:25,136	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='X0における傾き(s = 勾配 ∂x f) を算出。'
+2025-09-19 00:55:25,136	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='傾きが負　(<0)'
+2025-09-19 00:55:25,136	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='正の方向に進むと、値はもっと小さくできる可能性'
+2025-09-19 00:55:25,136	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='→次の探索地点は正の方向に進める'
+2025-09-19 00:55:25,137	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='傾きが正 (>0)'
+2025-09-19 00:55:25,137	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='正の方向に進むと値は増える。'
+2025-09-19 00:55:25,137	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='負の方向に戻ると値は小さくできる'
+2025-09-19 00:55:25,137	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='→　次の探索地点は負の方向に戻る。'
+2025-09-19 00:55:25,138	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='学習率'
+2025-09-19 00:55:25,138	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='1回の学習でどれだけパラメタを更新すべきか'
+2025-09-19 00:55:25,139	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='(学習すべきか)を決定する'
+2025-09-19 00:55:25,139	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='多すぎても少なすぎてもNG'
+2025-09-19 00:55:25,139	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='学習率: 0.1'
+2025-09-19 00:55:25,140	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='学習率: 0.01'
+2025-09-19 00:55:25,140	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='学習率: 0.9'
+2025-09-19 00:55:25,140	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='到達できず'
+2025-09-19 00:55:25,141	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='F = x^2 + y^2 の最小値検出: 20ステップ'
+2025-09-19 00:55:25,141	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='最小値(0,0)に到達'
+2025-09-19 00:55:25,141	__main__	INFO	70	[TEXT] level=0, font=10.5, total=2, color=#000000, text='オーバーシュートしているが、収束'
+2025-09-19 00:55:25,142	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,142	__main__	INFO	122	[IMAGE] Linked images_DLF/page_9.png (66% width)
+2025-09-19 00:55:25,142	__main__	INFO	35	Processing Slide 10 ...
+2025-09-19 00:55:25,143	__main__	INFO	41	[CHAPTER] New chapter: ニューラルネットワークに対する勾配
+2025-09-19 00:55:25,143	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='形状2x3、　重みWのニューラルネットワークにおける'
+2025-09-19 00:55:25,143	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='損失関数Lの勾配の算出'
+2025-09-19 00:55:25,145	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='重みをガウス分布で初期化。'
+2025-09-19 00:55:25,145	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='z = Wx'
+2025-09-19 00:55:25,146	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='Y = softmax(z)'
+2025-09-19 00:55:25,146	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,147	__main__	INFO	122	[IMAGE] Linked images_DLF/page_10.png (66% width)
+2025-09-19 00:55:25,147	__main__	INFO	35	Processing Slide 11 ...
+2025-09-19 00:55:25,147	__main__	INFO	41	[CHAPTER] New chapter: ミニバッチ学習
+2025-09-19 00:55:25,147	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='考え方'
+2025-09-19 00:55:25,148	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='以降の処理をiters_num(=10,000)回繰り返し'
+2025-09-19 00:55:25,148	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='1.		学習/正解データ(train_size=60,000個)からbatch_size(=100)個を取り出し'
+2025-09-19 00:55:25,148	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='2.		勾配計算'
+2025-09-19 00:55:25,148	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='3.		パラメタ更新'
+2025-09-19 00:55:25,149	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='4. 	効果確認'
+2025-09-19 00:55:25,149	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='→　述べ1,000,000回(iterms_num x batch_size)の処理を繰り返し'
+2025-09-19 00:55:25,149	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='学習が進むほど精度が上がっていく'
+2025-09-19 00:55:25,150	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='学習データ'
+2025-09-19 00:55:25,150	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='(60,000個)'
+2025-09-19 00:55:25,150	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='正解データ'
+2025-09-19 00:55:25,151	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='(60,000個)'
+2025-09-19 00:55:25,151	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='エポック'
+2025-09-19 00:55:25,152	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='訓練データをすべて使いきったときの回数'
+2025-09-19 00:55:25,152	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='60,000 / 100 = 600回ごとに1エポックになる。'
+2025-09-19 00:55:25,152	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,152	__main__	INFO	122	[IMAGE] Linked images_DLF/page_11.png (66% width)
+2025-09-19 00:55:25,153	__main__	INFO	35	Processing Slide 12 ...
+2025-09-19 00:55:25,153	__main__	INFO	41	[CHAPTER] New chapter: 逆誤差伝搬法: 考え方
+2025-09-19 00:55:25,153	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='計算グラフ'
+2025-09-19 00:55:25,154	__main__	INFO	70	[TEXT] level=1, font=12.0, total=2, color=#000000, text='計算過程をグラフ(ノード、エッジ)によって表したもの。'
+2025-09-19 00:55:25,154	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='順方向'
+2025-09-19 00:55:25,154	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='目的'
+2025-09-19 00:55:25,155	__main__	INFO	70	[TEXT] level=1, font=18, total=1, color=#000000, text='機械学習で用いられる「勾配降下法」で算出する、	勾配の数値計算(微分)の処理速度が遅いため、効率よく解くために導入する。'
+2025-09-19 00:55:25,155	__main__	INFO	70	[TEXT] level=1, font=12.0, total=2, color=#000000, text='順方向の考え方'
+2025-09-19 00:55:25,155	__main__	INFO	70	[TEXT] level=1, font=12.0, total=2, color=#000000, text='100円のりんごを2個購入する。'
+2025-09-19 00:55:25,156	__main__	INFO	70	[TEXT] level=1, font=12.0, total=2, color=#000000, text='消費税10%がかかる場合、合計金額は？'
+2025-09-19 00:55:25,156	__main__	INFO	70	[TEXT] level=1, font=12.0, total=2, color=#000000, text='逆方向'
+2025-09-19 00:55:25,156	__main__	INFO	70	[TEXT] level=1, font=12.0, total=2, color=#000000, text='りんごの値段(x)が値上がりした場合、'
+2025-09-19 00:55:25,156	__main__	INFO	70	[TEXT] level=1, font=12.0, total=2, color=#000000, text='最終的な合計金額y=f(x,y)にどのように影響するか？'
+2025-09-19 00:55:25,157	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='微分法に於ける連鎖律'
+2025-09-19 00:55:25,157	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='複数の関数が合成された合成関数を微分するとき、'
+2025-09-19 00:55:25,157	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='その導関数がそれぞれの導関数の積で与えられるという関係式のこと。'
+2025-09-19 00:55:25,157	__main__	INFO	70	[TEXT] level=0, font=14.0, total=1, color=#000000, text='→　各計算(関数)をノードに分解し、それぞれの微分の積を計算するもの'
+2025-09-19 00:55:25,158	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,158	__main__	INFO	122	[IMAGE] Linked images_DLF/page_12.png (66% width)
+2025-09-19 00:55:25,158	__main__	INFO	35	Processing Slide 13 ...
+2025-09-19 00:55:25,158	__main__	INFO	41	[CHAPTER] New chapter: 逆誤差伝搬法: 実装方法
+2025-09-19 00:55:25,159	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='加算レイヤ'
+2025-09-19 00:55:25,159	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='各ノードを「レイヤー」という概念で実装、それらを連結することで計算グラフを構築'
+2025-09-19 00:55:25,160	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='乗算レイヤ'
+2025-09-19 00:55:25,160	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='シグモイド関数レイヤ'
+2025-09-19 00:55:25,160	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='あああ'
+2025-09-19 00:55:25,161	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='xが∂xだけ変化したときの損失関数Lの誤差　∂L /∂xは、∂L / ∂yを用いて、'
+2025-09-19 00:55:25,161	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='x'
+2025-09-19 00:55:25,162	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='+'
+2025-09-19 00:55:25,162	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='B'
+2025-09-19 00:55:25,162	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='W'
+2025-09-19 00:55:25,163	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='X'
+2025-09-19 00:55:25,163	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='Y'
+2025-09-19 00:55:25,163	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='+'
+2025-09-19 00:55:25,164	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='Z'
+2025-09-19 00:55:25,164	__main__	INFO	70	[TEXT] level=0, font=11.0, total=1, color=#000000, text='RELU関数'
+2025-09-19 00:55:25,165	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,165	__main__	INFO	122	[IMAGE] Linked images_DLF/page_13.png (66% width)
+2025-09-19 00:55:25,165	__main__	INFO	35	Processing Slide 14 ...
+2025-09-19 00:55:25,165	__main__	INFO	44	[TITLE] Slide title (level 2): 逆誤差伝搬法: 実装方法
+2025-09-19 00:55:25,166	__main__	INFO	70	[TEXT] level=0, font=18.0, total=0, color=#000000, text='Affineレイヤ'
+2025-09-19 00:55:25,166	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='各ノードを「レイヤー」という概念で実装、それらを連結することで計算グラフを構築'
+2025-09-19 00:55:25,167	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='xが∂xだけ変化したときの損失関数Lの誤差　∂L /∂xは、∂L / ∂yを用いて、'
+2025-09-19 00:55:25,167	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='x'
+2025-09-19 00:55:25,167	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='+'
+2025-09-19 00:55:25,168	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='B'
+2025-09-19 00:55:25,168	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='W'
+2025-09-19 00:55:25,169	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='X'
+2025-09-19 00:55:25,169	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='Y'
+2025-09-19 00:55:25,169	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='+'
+2025-09-19 00:55:25,170	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='Z'
+2025-09-19 00:55:25,170	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,170	__main__	INFO	122	[IMAGE] Linked images_DLF/page_14.png (66% width)
+2025-09-19 00:55:25,171	__main__	INFO	35	Processing Slide 15 ...
+2025-09-19 00:55:25,171	__main__	INFO	46	[TITLE] No title found
+2025-09-19 00:55:25,171	__main__	INFO	74	[TEXT] No text boxes found
+2025-09-19 00:55:25,171	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,172	__main__	INFO	122	[IMAGE] Linked images_DLF/page_15.png (66% width)
+2025-09-19 00:55:25,172	__main__	INFO	35	Processing Slide 16 ...
+2025-09-19 00:55:25,172	__main__	INFO	41	[CHAPTER] New chapter: パラメータの更新
+2025-09-19 00:55:25,172	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='確率的勾配降下法: SGD(stochastic gradient descent)'
+2025-09-19 00:55:25,173	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='モーメンタム: SGDに移動平均を導入したもの'
+2025-09-19 00:55:25,173	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='確率的勾配降下法: SGD(stochastic gradient descent)'
+2025-09-19 00:55:25,173	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,174	__main__	INFO	122	[IMAGE] Linked images_DLF/page_16.png (66% width)
+2025-09-19 00:55:25,174	__main__	INFO	35	Processing Slide 17 ...
+2025-09-19 00:55:25,174	__main__	INFO	46	[TITLE] No title found
+2025-09-19 00:55:25,174	__main__	INFO	74	[TEXT] No text boxes found
+2025-09-19 00:55:25,174	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,174	__main__	INFO	122	[IMAGE] Linked images_DLF/page_17.png (66% width)
+2025-09-19 00:55:25,175	__main__	INFO	35	Processing Slide 18 ...
+2025-09-19 00:55:25,175	__main__	INFO	46	[TITLE] No title found
+2025-09-19 00:55:25,175	__main__	INFO	74	[TEXT] No text boxes found
+2025-09-19 00:55:25,176	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,176	__main__	INFO	122	[IMAGE] Linked images_DLF/page_18.png (66% width)
+2025-09-19 00:55:25,176	__main__	INFO	35	Processing Slide 19 ...
+2025-09-19 00:55:25,176	__main__	INFO	41	[CHAPTER] New chapter: 過学習:
+2025-09-19 00:55:25,177	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='確率的勾配降下法'
+2025-09-19 00:55:25,177	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='SGD(stochastic gradient descent)'
+2025-09-19 00:55:25,177	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='モーメンタム'
+2025-09-19 00:55:25,178	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='SGDに移動平均を導入したもの'
+2025-09-19 00:55:25,178	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='Weight_decay = 0.1'
+2025-09-19 00:55:25,178	__main__	INFO	70	[TEXT] level=0, font=18, total=0, color=#000000, text='Weight_decay = 0'
+2025-09-19 00:55:25,179	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='訓練データだけに適用しすぎてしまい、'
+2025-09-19 00:55:25,179	__main__	INFO	70	[TEXT] level=0, font=12.0, total=1, color=#000000, text='訓練データに含まれない他のデータにはうまく対応できない状態'
+2025-09-19 00:55:25,179	__main__	INFO	117	[TABLE] No tables found
+2025-09-19 00:55:25,179	__main__	INFO	122	[IMAGE] Linked images_DLF/page_19.png (66% width)
+2025-09-19 00:55:25,180	__main__	INFO	129	Markdown saved to /home/yuta/ppt2md/DLF.md
