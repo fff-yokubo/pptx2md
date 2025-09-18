@@ -1,0 +1,13 @@
+2025-09-19 00:27:35,973	__main__	INFO	30	Loading presentation: sample2.pptx
+2025-09-19 00:27:36,005	__main__	INFO	36	Processing Slide 1 ...
+2025-09-19 00:27:36,006	__main__	INFO	47	[CHAPTER] New chapter: プレゼン資料の作成で使える情報量の多い表のテンプレート
+2025-09-19 00:27:36,007	__main__	INFO	86	[TEXT] level=0, font=18, total=0, text='https://raku-pre.com/'
+2025-09-19 00:27:36,007	__main__	INFO	86	[TEXT] level=0, font=12.0, total=1, text='本ファイルのスライドは個人・商用目的ともに無料でご自由に利用いただけます。また、カスタマイズもご自由にいただきます。'
+2025-09-19 00:27:36,007	__main__	INFO	86	[TEXT] level=0, font=12.0, total=1, text='ただし、本ファイル自体の商用を目的とした大量の再配布は、原則禁止させていただいております。再配布をご検討の際には、サイト内のお問い合わせフォーム（https://raku-pre.com/contact/）よりご連絡いただきますようお願いいたします。'
+2025-09-19 00:27:36,007	__main__	INFO	86	[TEXT] level=0, font=12.0, total=1, text='フリー素材の画像は一部差し換え、削除しています。'
+2025-09-19 00:27:36,008	__main__	INFO	153	[TABLE] No tables found
+2025-09-19 00:27:36,008	__main__	INFO	161	[IMAGE] Linked images_sample2/page_1.png (66% width)
+2025-09-19 00:27:36,008	__main__	INFO	36	Processing Slide 2 ...
+2025-09-19 00:27:36,009	__main__	INFO	47	[CHAPTER] New chapter: 今期取り組みと残課題
+2025-09-19 00:27:36,009	__main__	INFO	91	[TEXT] No text boxes found
+2025-09-19 00:27:36,009	__main__	INFO	101	[TABLE] Found Table 1
